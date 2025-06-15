@@ -1,17 +1,10 @@
-Dandelion 
+Forager's Insight has two main categories of crops. Flower Crops and Tree Crops.
 
-Rose
+# **Flower Crops**
 
-Poppy
+Dandelion, Rose, Poppy and Sunflower. These function similarly to the crops of Farmer's Delight in how they are obtained. Vanilla Poppy, Rose Bushes, Sunflowers and Dandelions now function like Wild Crops when broken with a Knife, dropping the respective Seed and allowing it to be cultivated.
 
-Sunflower
+# **Tree Crops** 
+Oak, Spruce, Dark Oak and Birch. Bountiful Trees are new variants that exist for Oak, Dark Oak and Spruce. These variants have a special Bountiful X Leaves block respective to the tree. These Leaves progress in stages with the final stage becoming Shearable and dropping its respective crop.
 
-
-Bountiful Dark Oak
-
-Bountiful Oak
-
-Bountiful Spruce
-
-
-Birch Tapping
+Lastly is Birch Tapping. Players can use a Tapper (Knife + Bucket) to tap Birch Trees to extract sap over time. Sap has a few uses like being cookable into syrup or being used to make Slimeballs.
