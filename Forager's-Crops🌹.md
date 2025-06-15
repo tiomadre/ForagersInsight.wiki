@@ -7,4 +7,4 @@ Dandelion, Rose, Poppy and Sunflower. These function similarly to the crops of F
 # **Tree Crops** 
 Oak, Spruce, Dark Oak and Birch. Bountiful Trees are new variants that exist for Oak, Dark Oak and Spruce. These variants have a special Bountiful X Leaves block respective to the tree. These Leaves progress in stages with the final stage becoming Shearable and dropping its respective crop.
 
-Lastly is Birch Tapping. Players can use a Tapper (Knife + Bucket) to tap Birch Trees to extract sap over time. Sap has a few uses like being cookable into syrup or being used to make Slimeballs.
+Lastly is Birch. Birch functions differently to the other Tree Crops in that it makes use of a new tool called the Tapper. Players can use a Tapper (Knife + Bucket) to tap Birch Trees to extract sap over time. Sap has a few uses like being cookable into syrup or being used to make Slimeballs.
