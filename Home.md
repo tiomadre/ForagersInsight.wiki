@@ -1,1 +1,1 @@
-Welcome to the ForagersInsight wiki!
+![image](https://github.com/user-attachments/assets/c4770592-fb81-40ee-ac8b-30b736b38435)
