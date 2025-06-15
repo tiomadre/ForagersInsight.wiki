@@ -5,11 +5,14 @@ Mallets have the same tiers as Knives.
 
 ![image](https://github.com/user-attachments/assets/2423c69e-7b85-42cc-9235-b0f4be1f4308)
 
-
 # **Handbasket**
 A new gathering tool that acts as an additional inventory for certain natural blocks, items as well as knife and shear drops. These drops will prioritize going into the handbasket's inventory instead of the player's main. In addition, the handbasket's sprite changes, signifying to the player that it has no more unique slots left. All allowed drops are contained within the #handbasket_allowed tag.
 
-![image](https://github.com/user-attachments/assets/c8dcb0a7-e5fb-4bb8-8885-d8b706fe3c12)
+![image](https://github.com/user-attachments/assets/4cd0f1a7-dc42-49db-85c1-3b2047f354e4)
 
+# **Shears**
+A familiar tool with a new early game tier in Flint Shears, as well as new Snip (right-click) interactions! In addition, Fortune will now benefit all old and new Snip interactions. Examples of new Snip interactions: Snip Sugarcane, Kelp and Chicken Feathers. 
 
-**Interactions**
+Shears can also be used on some things that normally use regular right-hand interactions like picking Berry Bushes or Tomatoes. Snipping these will instead grant the max possible harvest and allows them to be affected by Fortune!
+
+![image](https://github.com/user-attachments/assets/69a9231b-4302-4e09-b4cf-8fdf8522f1a9)
