@@ -6,7 +6,7 @@ A utility enchantment for Hoes, Shears and Knives. Breaking blocks with these to
 
 **Concussive**
 
-A combat enchantment for Mallets and Shovels. Landing a hit on an enemy will _stun_ the target for a set duration and incurring a cooldown. These both scale with enchantment's rank. In addition, this enchantment increases the damage of critical strikes by 10%.
+A combat enchantment for Mallets and Shovels. Landing a hit on an enemy will _stun_ the target for a set duration and incurring a unique cooldown on each enemy hit. These both scale with enchantment's rank. In addition, this enchantment increases the damage of critical strikes by 10%.
 
 I: 2s stun, 12s target cooldown
 
