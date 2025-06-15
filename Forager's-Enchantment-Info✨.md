@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/b1edb4f7-fb01-4580-96c6-fbe71f15b3eb)
+![image](https://github.com/user-attachments/assets/72459b2c-a126-4841-b5ad-512068ea8aba)
 
 Forager's Insight has the following enchantments: Farmhand and Concussive.
 
