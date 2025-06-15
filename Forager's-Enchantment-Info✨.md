@@ -1,7 +1,5 @@
 ![image](https://github.com/user-attachments/assets/72459b2c-a126-4841-b5ad-512068ea8aba)
 
-Forager's Insight has the following enchantments: Farmhand and Concussive.
-
 **Farmhand** 
 
 A utility enchantment for Hoes, Shears and Knives. Breaking blocks with these tools will cause the drops to go directly into the player inventory. Breaking crops will replant their seed, essentially resetting the crop's stage, and will place all drops directly into the player's inventory. Direct inventory placement also works with Shears Snip interactions (right-clicks.)
