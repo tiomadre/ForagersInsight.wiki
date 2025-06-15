@@ -4,7 +4,8 @@
 A new tool that can be used to crush certain blocks and crops. This tool functions like a pickaxe but also has unique right click interactions, allowing players to crush certain blocks or crops, for example players can crush Gravel to guarantee Flint, or crush Wheat into Wheat Flour. In addition, the Mallet can be used on the Cutting Board
 
 Mallets have the same tiers as Knives. 
-![image](https://github.com/user-attachments/assets/b7cb2fd7-13ac-48ed-ac19-2099da4023a1)
+
+![image](https://github.com/user-attachments/assets/2423c69e-7b85-42cc-9235-b0f4be1f4308)
 
 
 # **Handbasket**
