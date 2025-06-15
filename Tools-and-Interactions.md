@@ -15,4 +15,4 @@ A familiar tool with a new early game tier in Flint Shears, as well as new Snip 
 
 Shears can also be used on some things that normally use regular right-hand interactions like picking Berry Bushes or Tomatoes. Snipping these will instead grant the max possible harvest and allows them to be affected by Fortune!
 
-![image](https://github.com/user-attachments/assets/69a9231b-4302-4e09-b4cf-8fdf8522f1a9)
+![image](https://github.com/user-attachments/assets/ef8bcafb-ec55-4d49-a244-b4bbe432594d)
