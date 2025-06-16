@@ -1,3 +1,5 @@
+![image](https://github.com/user-attachments/assets/09b5a488-f508-4bb5-b6b5-9928b819236e)
+
 Forager's Insight has two main categories of crops. Flower Crops and Tree Crops.
 
 # **Flower Crops**
