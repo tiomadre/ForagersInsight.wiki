@@ -29,8 +29,8 @@ Shears can also be used on some things that normally use regular right-hand inte
 
 **Current Interactions**
 
-New Snips: Bountiful Leaves; Chickens; Kelp; Sugarcane; Sweet Berries; Tomatoes.
+**New Snips**: Bountiful Leaves; Chickens; Kelp; Sugarcane; Sweet Berries; Tomatoes.
 
-Old Snips, but now affected by Fortune: Mushroom Colonies; Sheep 
+**Old Snips**, but now affected by Fortune: Mushroom Colonies; Sheep 
 
 ![image](https://github.com/user-attachments/assets/ef8bcafb-ec55-4d49-a244-b4bbe432594d)
