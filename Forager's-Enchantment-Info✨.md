@@ -1,4 +1,5 @@
-# ![image](https://github.com/user-attachments/assets/72e30de5-626c-42e1-b134-46ad537a4695)
+#![image](https://github.com/user-attachments/assets/1facd49e-2339-4d49-958a-baa6b282764e)
+
 
 # **Farmhand** 
 A utility enchantment for Hoes, Shears and Knives. Breaking blocks with these tools will cause the drops to go directly into the player inventory. Breaking crops will replant their seed, essentially resetting the crop's stage, and will place all drops directly into the player's inventory. Direct inventory placement also works with Shears Snip interactions (right-clicks.)
