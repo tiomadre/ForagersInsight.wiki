@@ -5,7 +5,7 @@ A new tool that can be used to crush certain blocks and crops. This tool functio
 
 Mallets have the same tiers as Knives. 
 
-![image](https://github.com/user-attachments/assets/2423c69e-7b85-42cc-9235-b0f4be1f4308)
+<img width="640" height="128" alt="image" src="https://github.com/user-attachments/assets/b6f342b9-4435-45ef-ab57-5d579c94f4e5" />
 
 **Current Interactions**
 
@@ -20,7 +20,8 @@ A new gathering tool that acts as an additional inventory for certain natural bl
 
 In addition, the Handbasket's sprite changes, signifying to the player that it has no more unique slots left. All allowed drops are contained within the #handbasket_allowed tag.
 
-![image](https://github.com/user-attachments/assets/c4ce895f-3c1b-401e-ae2b-1215da4ba807)
+<img width="256" height="128" alt="image" src="https://github.com/user-attachments/assets/fd42adb5-87b2-4ff4-a12b-b13c4ca76108" />
+<img width="176" height="166" alt="image" src="https://github.com/user-attachments/assets/45a13ae5-d19b-434d-a470-ddc2d79230f6" />
 
 # **Shears**
 A familiar tool with a new early game tier in Flint Shears, as well as new Snip (right-click) interactions! In addition, Fortune will now benefit all old and new Snip interactions.
@@ -33,4 +34,4 @@ Shears can also be used on some things that normally use regular right-hand inte
 
 **Old Snips**, but now affected by Fortune: Mushroom Colonies; Sheep 
 
-![image](https://github.com/user-attachments/assets/ef8bcafb-ec55-4d49-a244-b4bbe432594d)
+<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/d2562928-af06-455d-9f9a-9272529da67d" />
