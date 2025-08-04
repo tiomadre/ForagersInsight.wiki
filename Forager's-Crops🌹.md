@@ -11,4 +11,4 @@ Oak, Spruce, Dark Oak and Birch. Bountiful Trees are new variants that exist for
 
 Lastly is Birch. Birch functions differently to the other Tree Crops in that it makes use of a new tool called the Tapper. Players can use a Tapper (Flint Knife + Bucket) to tap Birch Trees to extract sap over time. Sap has a few uses like being cookable into syrup or being used to make Slimeballs.
 
-BIRCH AND SUNFLOWER ARE NOT CURRENTLY FULLY IMPLEMENTED!
+SUNFLOWER IS NOT CURRENTLY FULLY IMPLEMENTED AS OF THE TIP N TAP UPDATE
