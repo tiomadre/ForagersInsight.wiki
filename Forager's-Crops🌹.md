@@ -5,16 +5,16 @@ Forager's Insight has two main categories of crops. Flower Crops and Tree Crops.
 # **Vanilla Flower Crops**
 Rose Bushes, Poppy and Dandelion will function similarly to the crops of Farmer's Delight in how they are obtained, in that they can be broken with a Knife to drop their respective seed and cultivate them. 
 
-**Rose Bush**: Drops Rose Hips on Knife breaking the vanilla flower. Plant it to grow a Cultivated Rose Bush, at max stage this can be harvested to get 2 Rose Hips. Breaking the crop with a Knife on max stage will also drop Rose Petals!
+#**Rose Bush**: Drops Rose Hips on Knife breaking the vanilla flower. Plant it to grow a Cultivated Rose Bush, at max stage this can be harvested to get 2 Rose Hips. Breaking the crop with a Knife on max stage will also drop Rose Petals!
 
-**Poppy**: Drops Poppy Seeds on Knife breaking the vanilla flower. Plant it to grow a Cultivated Poppy Bush, at max stage this can be harvested to get 2 Poppy Seeds. Breaking the crop with a Knife on max stage will also drop Red Dye!
+#**Poppy**: Drops Poppy Seeds on Knife breaking the vanilla flower. Plant it to grow a Cultivated Poppy Bush, at max stage this can be harvested to get 2 Poppy Seeds. Breaking the crop with a Knife on max stage will also drop Red Dye!
 
-**Dandelion**: Drops a Dandelion Root on Knife breaking the vanilla flower. Plant it to grow a Cultivated Dandelion Bush, at max stage this can be harvested to get 2 Dandelion Roots. Breaking the crop with a Knife on max stage will also drop Yellow Dye!
+#**Dandelion**: Drops a Dandelion Root on Knife breaking the vanilla flower. Plant it to grow a Cultivated Dandelion Bush, at max stage this can be harvested to get 2 Dandelion Roots. Breaking the crop with a Knife on max stage will also drop Yellow Dye!
 
 # **Forager's Insight Flower Crops**
 At the moment, the only non Vanilla flower is Roselle! Roselle would generate in Savannahs!
 
-**Roselle Bush**: Drops a Roselle Calyx on Knife breaking the flower. Plant it to grow a Cultivated Roselle Bush, at max stage this can be harvested to get 2 Roselle Calyces. Breaking the crop with a Knife on max stage will also drop Roselle Petals!
+#**Roselle Bush**: Drops a Roselle Calyx on Knife breaking the flower. Plant it to grow a Cultivated Roselle Bush, at max stage this can be harvested to get 2 Roselle Calyces. Breaking the crop with a Knife on max stage will also drop Roselle Petals!
 
 # **Tree Crops** 
 Oak, Spruce, Dark Oak and Birch. Bountiful Trees are new variants that exist for Oak, Dark Oak and Spruce. These variants have a special Bountiful X Leaves block respective to the tree. These Leaves progress in stages with the final stage becoming pickable by hand and dropping 1 of its respective crop. Players can instead Snip with Shears to guarantee 2 drops of the respective crop, plus extra if enchanted with Fortune.
