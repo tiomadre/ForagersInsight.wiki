@@ -3,3 +3,5 @@
 # **Other Foods**
 
 Foods like Cocoa Beans, Kelp, Beets and Rabbit will receive additional dishes to make cultivating or farming them more worthwhile.
+
+In addition, Cocoa Beans will be able to be crushed to get Cocoa Powder and Rabbit can be chopped to get Rabbit Legs, making them more efficient in recipes that call for them.
