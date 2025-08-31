@@ -19,4 +19,10 @@ At the moment, the only non Vanilla flower is Roselle! Roselle would generate in
 # **Tree Crops** 
 Oak, Spruce, Dark Oak and Birch. Bountiful Trees are new variants that exist for Oak, Dark Oak and Spruce. These variants have a special Bountiful X Leaves block respective to the tree. These Leaves progress in stages with the final stage becoming pickable by hand and dropping 1 of its respective crop. Players can instead Snip with Shears to guarantee 2 drops of the respective crop, plus extra if enchanted with Fortune.
 
-Lastly is Birch. Birch functions differently to the other Tree Crops in that it makes use of a new tool called the Tapper. Players can use a Tapper (Flint Knife + Bucket) to tap Birch Trees to extract sap over time. Sap has a few uses like being cookable into syrup or being used to make Slimeballs.
+**Bountiful Oak**: Right click Mature Bountiful Oak Leaves to pluck an Apple. Snip with Shears (right click) to get 2 Apples instead.
+
+**Bountiful Dark Oak** Right click Mature Bountiful Dark Oak Leaves to pluck a Black Acorn. Snip with Shears to get 2 Black Acorns instead.
+
+**Bountiful Spruce** Right click Bountiful Spruce Tips to pluck a Spruce Tip. Snip with Shears to get 2 Spruce Tips instead.
+
+**Birch**: Birch functions differently to the other Tree Crops in that it makes use of a new tool called the Tapper. Players can use a Tapper (Flint Knife + Bucket) to tap Birch Trees to extract sap over time. Sap has a few uses like being cookable into syrup or being used to make Slimeballs.
