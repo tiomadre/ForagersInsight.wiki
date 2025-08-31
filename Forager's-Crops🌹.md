@@ -11,12 +11,12 @@ Rose Bushes, Poppy and Dandelion will function similarly to the crops of Farmer'
 
 **Dandelion**: Drops a Dandelion Root on Knife breaking the vanilla flower. Plant it to grow a Cultivated Dandelion Bush, at max stage this can be harvested to get 2 Dandelion Roots. Breaking the crop with a Knife on max stage will also drop Yellow Dye!
 
+**SUNFLOWER IS NOT CURRENTLY FULLY IMPLEMENTED AS OF THE TIP N TAP UPDATE AND WILL NO LONGER BE A CROP PAST THAT UPDATE.**
+
 # **Forager's Insight Flower Crops**
 At the moment, the only non Vanilla flower is Roselle! Roselle would generate in Savannahs!
 
 **Roselle Bush**: Drops a Roselle Calyx on Knife breaking the flower. Plant it to grow a Cultivated Roselle Bush, at max stage this can be harvested to get 2 Roselle Calyces. Breaking the crop with a Knife on max stage will also drop Roselle Petals!
-
-**SUNFLOWER IS NOT CURRENTLY FULLY IMPLEMENTED AS OF THE TIP N TAP UPDATE AND WILL NO LONGER BE A CROP PAST THIS UPDATE.**
 
 # **Tree Crops** 
 Oak, Spruce, Dark Oak and Birch. Bountiful Trees are new variants that exist for Oak, Dark Oak and Spruce. These variants have a special Bountiful X Leaves block respective to the tree. These Leaves progress in stages with the final stage becoming pickable by hand and dropping 1 of its respective crop. Players can instead Snip with Shears to guarantee 2 drops of the respective crop, plus extra if enchanted with Fortune.
