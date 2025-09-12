@@ -10,4 +10,4 @@ Ex.2) New crushed items like Cocoa Powder and Wheat Flour will be accepted in so
 
 # **Experience from Foraging & Farming**
 
-Players will finally be rewarded with some experience for harvesting mature crops or for foraging wild crops with a knife!
+Players will be rewarded with some experience for harvesting mature crops or for foraging wild crops with a knife!
