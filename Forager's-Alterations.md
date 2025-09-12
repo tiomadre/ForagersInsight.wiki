@@ -1,4 +1,4 @@
-Forager's Insight also aims to improve on certain aspects of Vanilla.
+Forager's Insight will on certain aspects of Vanilla like recipes and interactions!
 
 # **Recipe Overrides**
 
