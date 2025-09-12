@@ -1,6 +1,6 @@
 ![image](https://github.com/user-attachments/assets/52422ea7-ada9-4d76-8515-20723d61f828)
 
-# **Mallet**
+# **Mallets and Crushing**
 A new tool that can be used to crush certain blocks and crops. This tool functions like a pickaxe but also has unique right click interactions, allowing players to crush certain blocks or crops, for example players can crush Gravel to guarantee Flint, or crush Wheat into Wheat Flour. In addition, the Mallet can be used on the Cutting Board
 
 Mallets have the same tiers as Knives. 
@@ -23,15 +23,15 @@ In addition, the Handbasket's sprite changes, signifying to the player that it h
 <img width="256" height="128" alt="image" src="https://github.com/user-attachments/assets/fd42adb5-87b2-4ff4-a12b-b13c4ca76108" />
 <img width="176" height="166" alt="image" src="https://github.com/user-attachments/assets/45a13ae5-d19b-434d-a470-ddc2d79230f6" />
 
-# **Shears**
-A familiar tool with a new early game tier in Flint Shears, as well as new Snip (right-click) interactions! In addition, Fortune will now benefit all old and new Snip interactions.
+# **Shears and Snipping**
+A familiar tool with a new early game tier in Flint Shears, as well as new Snipping (right-click) interactions! In addition, Fortune will now benefit all old and new Snipping interactions.
 
-Shears can also be used on some things that normally use regular right-hand interactions like picking Berry Bushes or Tomatoes. Snipping these will instead grant the max possible harvest and allows them to be affected by Fortune!
+Shears can also be used on some things that normally use regular right-hand interactions like picking Berry Bushes or Tomatoes. Snipping these will instead grant the **max** possible harvest and allows them to be affected by Fortune!
 
 **Current Interactions**
 
-**New Snips**: Bountiful Leaves; Chickens; Kelp; Sugarcane; Sweet Berries; Tomatoes.
+**New Snipping Interactions**: Bountiful Leaves; Chickens; Kelp; Sugarcane; Sweet Berries; Tomatoes.
 
-**Old Snips**, but now affected by Fortune: Mushroom Colonies; Sheep 
+**Old + FD Snipping Interactions**, now affected by Fortune: Mushroom Colonies; Sheep 
 
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/d2562928-af06-455d-9f9a-9272529da67d" />
