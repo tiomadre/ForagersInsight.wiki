@@ -11,7 +11,7 @@ Rose Bushes, Poppy and Dandelion will function similarly to the crops of Farmer'
 
 **Dandelion**: Drops a Dandelion Root on Knife breaking the vanilla flower. Plant it to grow a Cultivated Dandelion Bush, at max stage this can be harvested to get 2 Dandelion Roots. Breaking the crop with a Knife on max stage will also drop Yellow Dye!
 
-# **Forager's Insight Flower Crops**
+**Forager's Insight Flower Crops**
 At the moment, the only non Vanilla flower is Roselle! Roselle would generate in Savannahs!
 
 #**Roselle Bush**: Drops a Roselle Calyx on Knife breaking the flower. Plant it to grow a Cultivated Roselle Bush, at max stage this can be harvested to get 2 Roselle Calyces. Breaking the crop with a Knife on max stage will also drop Roselle Petals!
