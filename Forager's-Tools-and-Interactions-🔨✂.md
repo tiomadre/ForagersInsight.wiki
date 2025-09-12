@@ -16,9 +16,9 @@ Crack: Brick Blocks to Cracked Bricks Blocks
 Repair (w/ Mending): Anvils and Cracked Bricks
 
 # **Handbasket**
-A new gathering tool that acts as an additional inventory for certain natural blocks, items as well as knife and shear drops. These drops will prioritize going into the Handbasket's inventory instead of the player's main. 
+A new gathering tool that acts as an additional inventory for certain natural blocks and items as well as Knife and Shear drops. These drops will prioritize going into the Handbasket's inventory instead of the player's main inventory.  All allowed drops are contained within the #handbasket_allowed tag.
 
-In addition, the Handbasket's sprite changes, signifying to the player that it has no more unique slots left. All allowed drops are contained within the #handbasket_allowed tag.
+In addition, Handbaskets will rustle when picking up an item. Also the Handbasket's sprite changes when it has no more unique slots left to fill.
 
 <img width="256" height="128" alt="image" src="https://github.com/user-attachments/assets/fd42adb5-87b2-4ff4-a12b-b13c4ca76108" />
 <img width="176" height="166" alt="image" src="https://github.com/user-attachments/assets/45a13ae5-d19b-434d-a470-ddc2d79230f6" />
