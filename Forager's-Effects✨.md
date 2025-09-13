@@ -1,5 +1,9 @@
 ![image](https://github.com/user-attachments/assets/1facd49e-2339-4d49-958a-baa6b282764e)
 
+# **Bloom**
+A new effect that increases all experience gained by 20% and reduces the experience cost of actions that use it by 20$, like Anvils and Enchanting.
+<img width="180" height="180" alt="image" src="https://github.com/user-attachments/assets/71c262e5-74e4-4d62-9d84-6f10aff09049" />
+
 
 # **Chilled** 
 A new effect obtained from chilled and frozen foods. Chilled will extend the duration of any beneficial effects on the player for its duration, essentially freezing them for Chilled's duration.
@@ -10,3 +14,4 @@ A new effect obtained from chilled and frozen foods. Chilled will extend the dur
 A new effect obtained from certain Drinks. Medicinal makes the player immune to the application of Poison and Wither. If these effects are on the player when Medicinal is applied, the effects are removed and the player is healed per effect removed.
 
 <img width="180" height="180" alt="image" src="https://github.com/user-attachments/assets/99008adc-c692-42a6-b8a0-49dd9e84fef5" />
+
