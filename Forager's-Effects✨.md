@@ -1,7 +1,7 @@
 ![image](https://github.com/user-attachments/assets/1facd49e-2339-4d49-958a-baa6b282764e)
 
 # **Bloom**
-A new effect that increases all experience gained by 20% and reduces the experience cost of actions that use it by 20$, like Anvils and Enchanting.
+A new effect that increases all experience gained by 20% and reduces the experience cost of actions that use it by 20%, like Anvils and Enchanting.
 
 <img width="180" height="180" alt="image" src="https://github.com/user-attachments/assets/8c44f7c6-45a7-460f-8cf9-4a4f00fa39e2" />
 
