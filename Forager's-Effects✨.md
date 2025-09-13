@@ -3,7 +3,7 @@
 # **Bloom**
 A new effect that increases all experience gained by 20% and reduces the experience cost of actions that use it by 20$, like Anvils and Enchanting.
 
-<img width="180" height="180" alt="image" src="https://github.com/user-attachments/assets/0476d808-6157-4f1b-8de9-6a316521e8b8" />
+<img width="180" height="180" alt="image" src="https://github.com/user-attachments/assets/8c44f7c6-45a7-460f-8cf9-4a4f00fa39e2" />
 
 
 # **Chilled** 
