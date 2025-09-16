@@ -12,7 +12,7 @@ Ex.2) New crushed items like Cocoa Powder and Wheat Flour will be accepted in so
 
 Players will be rewarded with some experience for harvesting mature crops, harvesting non-player generated crops or foraging wild crops with a Knife!
 
-### **Current Experience Sources**
+### **Current Farming Experience Sources**
 
 The following interactions grant 0-1 XP:
 -Snipping from a grown mushroom colony.
