@@ -12,20 +12,38 @@ Ex.2) New crushed items like Cocoa Powder and Wheat Flour will be accepted in so
 
 Players will be rewarded with some experience for harvesting mature crops, harvesting non-player generated crops or foraging wild crops with a Knife!
 
-### **Current Farming Experience Sources**
+### **Foraging Experience Sources**
 
 The following interactions grant 0-1 XP:
+
+-Breaking a wild crop or wild flower with a Knife.
+
+-Breaking Grass and receiving Straw.
+
+***
+
+### **Farming Experience Sources**
+
+The following interactions grant 0-1 XP:
+
 -Snipping from a grown mushroom colony.
+
 -Harvesting or Snipping from Bountiful Leaves crops.
 
 The following interactions grant 1-2 XP:
+
 -Harvest mature crops, pumpkins and melons.
+
 -Use a bucket on a full Tapper.
+
 -Right-click harvestables with an empty hand or Shears. (This excludes Bountiful Leaves and Mushroom Colonies)
+
 -Milk an adult cow with a bucket.
+
 -Shear adult sheep or chickens.
 
 The following interactions grant 2-3 XP:
+
 -Collect Honey or Shear Honeycomb.
 
 Experience will not be gained from the following: Snipping Sugarcane; Snipping Kelp
