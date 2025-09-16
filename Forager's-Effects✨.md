@@ -7,7 +7,7 @@ A new effect that increases all experience gained by 20% and reduces the experie
 
 
 # **Chilled** 
-A new effect obtained from chilled and frozen foods. Chilled will extend the duration of any beneficial effects on the player for its duration, essentially freezing them for Chilled's duration.
+A new effect obtained from chilled and frozen foods. Chilled will extend the duration of any beneficial effects on the player for its duration, essentially freezing them for a duration.
 
 **This effect is not used in the most recent version and may be subject to removal or change due to change in content direction.** (Tip n Tap 1.0 and beyond)
 
