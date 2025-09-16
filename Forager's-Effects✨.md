@@ -14,7 +14,7 @@ A new effect obtained from chilled and frozen foods. Chilled will extend the dur
 <img width="180" height="180" alt="image" src="https://github.com/user-attachments/assets/99cfe47f-7ef8-4727-bcb7-c6131e6eb9c1" />
 
 # **Medicinal**
-A new effect obtained from certain Drinks. Medicinal makes the player immune to the application of Poison and Wither. If these effects are on the player when Medicinal is applied, the effects are removed and the player is healed per effect removed.
+A new effect obtained from a new class of Drinks called [Tonics](https://github.com/tiomadre/ForagersInsight/wiki/Forager's-Foods-%F0%9F%8D%B4#tonics). Medicinal makes the player immune to the application of Poison and Wither. If these effects are on the player when Medicinal is applied, the effects are removed and the player is healed per effect removed.
 
 <img width="180" height="180" alt="image" src="https://github.com/user-attachments/assets/99008adc-c692-42a6-b8a0-49dd9e84fef5" />
 
