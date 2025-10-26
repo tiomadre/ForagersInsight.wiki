@@ -8,6 +8,8 @@ Ex.1) Item Frames Leather recipe will give 2 Item Frames and a second recipe tha
 
 Ex.2) New crushed items like Cocoa Powder and Wheat Flour will be accepted in some recipes that use their respective parent Crop. 
 
+Other recipes like some foodstuffs unique to Farmer's Delight had their recipes overwritten to also use new crushed items from Forager's, like Cocoa Powder or Wheat Flour!
+
 # **Experience from Foraging & Farming**
 
 Players will be rewarded with some experience for harvesting mature crops, harvesting non-player generated crops or foraging wild crops with a Knife!
