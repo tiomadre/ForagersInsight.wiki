@@ -21,3 +21,6 @@ A new effect obtained from a new class of Drinks called [Tonics](https://github.
 
 <img width="180" height="180" alt="image" src="https://github.com/user-attachments/assets/99008adc-c692-42a6-b8a0-49dd9e84fef5" />
 
+# **Odorous** 
+A new effect only acquired through use of the Diffuser. Odorous causes a unit to smell and any nearby mobs will flee from the player. Hostile units will also avoid striking the player.
+
