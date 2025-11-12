@@ -35,3 +35,14 @@ Shears can also be used on some things that normally use regular right-hand inte
 **Old + FD Snipping Interactions**, now affected by Fortune: Mushroom Colonies; Sheep 
 
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/d2562928-af06-455d-9f9a-9272529da67d" />
+
+# **Diffuser and Scents**
+Players can craft Copper Ingots, Honeycomb and a Torch to make a Diffuser. Diffusers have three input slots that can intake aromatic items, certain combinations produce a Scent. Players know they have a possible scent when a Scent Icon appears in the output slot.
+
+Players can then right click with a Flint n Steel to begin diffusing a Scent.
+
+Scents permeate from the Diffuser in a 10 block radius, each applying a unique effect. Each Scent lasts 10 mins. Players can hit the Stop Scent button to cease any current Scent.
+
+<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/31060094-75b1-4eca-894e-490b73f83e2c" />
+
+
