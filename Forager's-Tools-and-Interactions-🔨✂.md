@@ -53,7 +53,7 @@ In addition, Diffusers can be used Underwater and will slowly restore Breath to 
 
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/31060094-75b1-4eca-894e-490b73f83e2c" />
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/16637496-b75c-42bc-bde0-313e4c460e7c" />
-<img width="320" height="640" alt="image" src="https://github.com/user-attachments/assets/9ec16ec4-5f9a-431d-9bb0-8644fe0268e0" />
+<img width="160" height="320" alt="image" src="https://github.com/user-attachments/assets/0b56f0f3-fd82-48f5-95d9-f224a76baeb8" />
 
 
 
