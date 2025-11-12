@@ -3,6 +3,8 @@
 # **Bloom**
 A new effect that increases all experience gained by 20% and reduces the experience cost of actions that use it by 20%, like Anvils and Enchanting.
 
+Bloom will also increase the minimum Foraging experience to 1 as opposed to a range of 0-1.(Added in Blossom n Bloom 2.5)
+
 
 <img width="180" height="180" alt="image" src="https://github.com/user-attachments/assets/8c44f7c6-45a7-460f-8cf9-4a4f00fa39e2" />
 
@@ -10,7 +12,7 @@ A new effect that increases all experience gained by 20% and reduces the experie
 # **Chilled** 
 A new effect obtained from chilled and frozen foods. Chilled will extend the duration of any beneficial effects on the player for its duration, essentially freezing them for a duration.
 
-**This effect is not used in the most recent version and may be subject to removal or change due to change in content direction.** (Tip n Tap 1.0 and beyond)
+**This effect is not used in the most recent versions and may be subject to removal or change due to change in content direction.** ( Unused in Tip n Tap 1.0 and beyond)
 
 <img width="180" height="180" alt="image" src="https://github.com/user-attachments/assets/99cfe47f-7ef8-4727-bcb7-c6131e6eb9c1" />
 
