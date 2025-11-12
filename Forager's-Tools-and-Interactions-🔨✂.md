@@ -45,8 +45,8 @@ Scents permeate from the Diffuser in a 10 block radius, each applying a unique e
 
 **Scents**
 * Rosey (gives Regeneration)
-* Coniferous (gives Resistance)
 * Floral (gives Bloom)
+* Coniferous (gives Resistance)
 * Foul (gives Odorous)
 
 In addition, Diffusers can be used Underwater and will slowly restore Breath to players within its Scent radius.
