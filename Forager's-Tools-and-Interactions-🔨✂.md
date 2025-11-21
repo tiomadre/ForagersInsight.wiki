@@ -1,9 +1,9 @@
 ![image](https://github.com/user-attachments/assets/52422ea7-ada9-4d76-8515-20723d61f828)
 
 # **Mallets and Crushing**
-A new tool that can be used to crush certain blocks and crops. This tool functions like a pickaxe but also has unique right click interactions, allowing players to crush certain blocks or crops, for example players can crush Gravel to guarantee Flint, or crush Wheat into Wheat Flour. In addition, the Mallet can be used on the Cutting Board
+A new tool that can be used to crush certain blocks and crops. This tool functions like a pickaxe but also has unique right click interactions, allowing players to crush certain blocks or crops, for example players can crush Gravel to guarantee Flint, or crush Wheat into Wheat Flour. 
 
-Mallets have the same tiers as Knives. 
+Mallets have the same tiers as Knives and can be used on the Cutting Board. In addition, crushing things on the Cutting Board will give more than just crushing a block in the world. 
 
 <img width="640" height="128" alt="image" src="https://github.com/user-attachments/assets/b6f342b9-4435-45ef-ab57-5d579c94f4e5" />
 
