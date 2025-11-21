@@ -37,11 +37,13 @@ Shears can also be used on some things that normally use regular right-hand inte
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/d2562928-af06-455d-9f9a-9272529da67d" />
 
 # **Diffuser and Scents**
-Players can craft Copper Ingots, Honeycomb and a Torch to make a Diffuser. Diffusers have three input slots that can intake aromatic items, certain combinations produce a Scent. Players know they have a possible scent when a Scent Icon appears in the output slot.
+Players can craft Copper Ingots, Honeycomb and a Torch to make a Diffuser. Diffusers have 4 input slots. The top input can take 1 of either Honeycomb or a Birch Sap Bottle, respectively increasing the Scent Radius or Duration by 20%. 
 
-Players can then right click with a Flint n Steel to begin diffusing a Scent.
+The row of three inputs can intake aromatic items, certain combinations produce a Scent. Players know they have a possible scent when a Scent Icon appears in the output slot. 
 
-Scents permeate from the Diffuser in a 10 block radius, each applying a unique effect. Each Scent lasts 10 mins. Players can hit the Stop Scent button to cease any current Scent.
+Players can then right click with a Flint n Steel once they have a Scent to begin diffusing.
+
+Unenhanced Scents last 10 mins and permeate from the Diffuser in a 10 block radius, applying a unique effect. Players can hit the Stop Scent button to cease the current Scent.
 
 **Scents**
 * Rosey (gives Regeneration)
