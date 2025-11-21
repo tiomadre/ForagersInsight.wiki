@@ -34,6 +34,8 @@ Shears can also be used on some things that normally use regular right-hand inte
 
 **Old + FD Snipping Interactions**, now affected by Fortune: Mushroom Colonies; Sheep 
 
+**_Note: Snipping Kelp or Sugarcane that only has a single block will not do anything. This is intended._**
+
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/d2562928-af06-455d-9f9a-9272529da67d" />
 
 # **Diffuser and Scents**
