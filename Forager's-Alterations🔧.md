@@ -14,6 +14,8 @@ Other recipes like some foodstuffs unique to Farmer's Delight had their recipes 
 
 Players will be rewarded with some experience for harvesting mature crops, harvesting non-player generated crops or foraging wild crops with a Knife!
 
+Additionally, the Bloom effect will cause players to gain at least 1 XP, minimum, when breaking eligible wild crops, grass or when right-click harvesting other harvestables that grant a range of 0-1 XP. Without Bloom these interactions remain a range 0-1 XP. (Added in Blossom n Bloom 2.5)
+
 ### **Foraging Experience Sources**
 
 The following interactions grant 0-1 XP:
