@@ -1,4 +1,6 @@
-Forager's Insight will on certain aspects of Vanilla like recipes and interactions!
+<img width="840" height="250" alt="image" src="https://github.com/user-attachments/assets/81f9dbe2-5a61-44aa-8d26-a0ac163d66e4" />
+
+Forager's Insight will alter certain aspects of Vanilla like recipes and interactions!
 
 # **Recipe Overrides**
 
