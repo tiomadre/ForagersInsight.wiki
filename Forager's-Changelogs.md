@@ -1,4 +1,3 @@
-
 <img width="840" height="250" alt="image" src="https://github.com/user-attachments/assets/ca4a6466-3027-421b-95a3-51e7abd8821b" />
 
 # **Forager's Insight Changelogs**
