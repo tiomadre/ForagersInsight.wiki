@@ -5,12 +5,12 @@ The changelog history in entirety is located here: https://modrinth.com/mod/fora
 
 # **Patches**
 
-**Blossom n Bloom** (2.5) (**_Current_**)
+[**Blossom n Bloom** (2.5) (**_Current_**)](https://modrinth.com/mod/foragers-insight/version/1.20.1-2.5(BnB))
 
-_**Blossom n Bloom** (2.0)_
+[_**Blossom n Bloom** (2.0)_](https://modrinth.com/mod/foragers-insight/version/1.20.1-2.0(BnB))
 
-_**Tip n Tap** (1.0)_
+[_**Tip n Tap** (1.0)_](https://modrinth.com/mod/foragers-insight/version/1.20.1-1.0(TnT))
 
-_**Tip n Tap** (0.5)_
+[_**Tip n Tap** (0.5)_](https://modrinth.com/mod/foragers-insight/version/1.20.1-0.5(TnT))
 
-_**Forager's Insight Alpha** (0.3)_
+[_**Forager's Insight Alpha** (0.3)_](https://modrinth.com/mod/foragers-insight/version/1.20.1-0.3)
