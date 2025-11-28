@@ -1,9 +1,7 @@
 # **Forager's Insight Patch History and Changelogs**
 Below players can find information for patches and their changelogs. Patches will be organized by most recent. 
 
-The changelogs are located here: https://modrinth.com/mod/foragers-insight/changelog
-
-The primary mod loader for the time being is Forge and 1.20.1 is the current version.
+The changelog history in entirety is located here: https://modrinth.com/mod/foragers-insight/changelog
 
 # **PATCH HISTORY **
 
