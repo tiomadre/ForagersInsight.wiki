@@ -1,15 +1,17 @@
 # **Forager's Insight Patch History and Changelogs**
-Below players can find information regarding patches and their changelogs. Patches will be organized by most recent.
+Below players can find information for patches and their changelogs. Patches will be organized by most recent. 
 
-# **Blossom n Bloom** (2.5)
+The changelogs are located here: https://modrinth.com/mod/foragers-insight/changelog
 
-<img width="548" height="360" alt="image" src="https://github.com/user-attachments/assets/fb578e30-b187-4f8e-a070-bdb923fe8913" />
+The primary modloader for the time being is Forge and 1.20.1 is the current version.
 
-***
+**PATCH HISTORY **
+# **Blossom n Bloom** (2.5) (**Current**)
 
+**Blossom n Bloom** (2.0)
 
+**Tip n Tap** (1.0)
 
-Tip n Tap
+**Tip n Tap** (0.5)
 
-
-Forager's Insight Alpha
+**Forager's Insight Alpha** (0.3)
