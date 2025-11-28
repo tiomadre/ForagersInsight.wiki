@@ -3,14 +3,14 @@ Below players can find information for patches and their changelogs. Patches wil
 
 The changelog history in entirety is located here: https://modrinth.com/mod/foragers-insight/changelog
 
-# **PATCH HISTORY **
+# **Patches**
 
-### **Blossom n Bloom** (2.5) (**_Current_**)
+**Blossom n Bloom** (2.5) (**_Current_**)
 
-**Blossom n Bloom** (2.0)
+_**Blossom n Bloom** (2.0)_
 
-**Tip n Tap** (1.0)
+_**Tip n Tap** (1.0)_
 
-**Tip n Tap** (0.5)
+_**Tip n Tap** (0.5)_
 
-**Forager's Insight Alpha** (0.3)
+_**Forager's Insight Alpha** (0.3)_
