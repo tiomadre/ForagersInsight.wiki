@@ -3,10 +3,11 @@ Below players can find information for patches and their changelogs. Patches wil
 
 The changelogs are located here: https://modrinth.com/mod/foragers-insight/changelog
 
-The primary modloader for the time being is Forge and 1.20.1 is the current version.
+The primary mod loader for the time being is Forge and 1.20.1 is the current version.
 
-**PATCH HISTORY **
-# **Blossom n Bloom** (2.5) (**Current**)
+# **PATCH HISTORY **
+
+### **Blossom n Bloom** (2.5) (**_Current_**)
 
 **Blossom n Bloom** (2.0)
 
