@@ -7,6 +7,8 @@ The changelog history in entirety is located here: https://modrinth.com/mod/fora
 
 # **Patches**
 
+Players can find individual logs for each patch below.
+
 [**Blossom n Bloom** (2.5) (**_Current_**)](https://modrinth.com/mod/foragers-insight/version/1.20.1-2.5(BnB))
 
 [_**Blossom n Bloom** (2.0)_](https://modrinth.com/mod/foragers-insight/version/1.20.1-2.0(BnB))
