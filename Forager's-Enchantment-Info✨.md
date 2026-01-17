@@ -9,7 +9,7 @@ Mallets can be enchanted with Mending. In doing so, enchanted Mallets will have 
 Ex.) Enchanted Mallets can be used to repair Cracked and Damaged Anvils.
 
 ## Fire Aspect
-Tappers can be enchanted with Fire Aspect. Fire Aspect enchanted Tappers will more gather Birch Syrup instead of Birch Sap, effectively skipping a step in the Syrup making process. In addition, these enchanted Tappers will harvest faster!
+Tappers can be enchanted with Fire Aspect. Fire Aspect enchanted Tappers will more gather Birch Syrup instead of Birch Sap, effectively skipping a step in the Syrup making process. In addition, these enchanted Tappers will harvest faster! (Added in Into the Woods)
 
 # **Unique Forager's Enchantments**
 
