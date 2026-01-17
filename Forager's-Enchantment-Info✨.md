@@ -9,10 +9,12 @@ Mallets can be enchanted with Mending. In doing so, enchanted Mallets will have 
 ## Fire Aspect
 Tappers can be enchanted with Fire Aspect. Fire Aspect enchanted Tappers will more gather Birch Syrup instead of Birch Sap, effectively skipping a step in the Syrup making process. In addition, these enchanted Tappers will harvest faster!
 
-# **Farmhand** 
+# **Unique Forager's Enchantments**
+
+## **Farmhand** 
 A utility enchantment for Hoes, Shears and Knives. Breaking blocks with these tools will cause the drops to go directly into the player inventory. Breaking crops will replant their seed, essentially resetting the crop's stage, and will place all drops directly into the player's inventory. Direct inventory placement also works with Shears Snip interactions (right-clicks.)
 
-# **Concussive**
+## **Concussive**
 A combat enchantment for Mallets and Shovels. Landing a hit on an enemy will _stun_ the target for a set duration and incurring a unique cooldown on each enemy hit. These both scale with enchantment's rank. In addition, this enchantment increases the damage of critical strikes by 10%.
 
 I: 2s stun, 12s target cooldown
