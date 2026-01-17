@@ -48,10 +48,10 @@ Players can then right click with a Flint n Steel once they have a Scent to begi
 Unenhanced Scents last 10 mins and permeate from the Diffuser in a 10 block radius, applying a unique effect. Players can hit the Stop Scent button to cease the current Scent.
 
 **Scents**
-* Rosey (gives Regeneration)
-* Floral (gives Bloom)
-* Coniferous (gives Resistance)
-* Foul (gives Odorous)
+* Rosey (gives Regeneration)  [Recipe: Rose Petal; Rose Petal; Rose Petal]
+* Floral (gives Bloom)   [Recipe: Rose Petal; Roselle Petal; Lilac (pre-Into the Woods) / Lilac Bloom] (changed in Into the Woods)
+* Coniferous (gives Resistance)  Recipe: Spruce Tip; Spruce Tip; Spruce Tip]
+* Foul (gives Odorous)  [Recipe: Organic Compost; Organic Compost; Organic Compost]
 
 In addition, Diffusers can be used Underwater and will slowly restore Breath to players within its Scent radius.
 
