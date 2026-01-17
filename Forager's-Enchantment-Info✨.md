@@ -4,7 +4,9 @@
 There are a few unique interactions with vanilla enchantments that Forager's Insight adds!
 
 ## Mending
-Mallets can be enchanted with Mending. In doing so, enchanted Mallets will have unique interactions with some Cracked blocks and right clicking these blocks will cause the Mallet to "repair" them and convert them to a non-cracked equivalent!
+Mallets can be enchanted with Mending. In doing so, enchanted Mallets will have unique interactions with some Cracked blocks and shift-right clicking these blocks will cause the Mallet to "repair" them and convert them to a non-cracked equivalent!
+
+Ex.) Enchanted Mallets can be used to repair Cracked and Damaged Anvils.
 
 ## Fire Aspect
 Tappers can be enchanted with Fire Aspect. Fire Aspect enchanted Tappers will more gather Birch Syrup instead of Birch Sap, effectively skipping a step in the Syrup making process. In addition, these enchanted Tappers will harvest faster!
