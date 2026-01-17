@@ -30,7 +30,7 @@ Shears can also be used on some things that normally use regular right-hand inte
 
 **Current Interactions**
 
-**New Snipping Interactions**: Bountiful Leaves; Chickens; Kelp; Sugarcane; Sweet Berries; Tomatoes.
+**New Snipping Interactions**: Blossoming Lilac + Bountiful Leaves; Chickens; Kelp; Sugarcane; Sweet Berries; Tomatoes.
 
 **Old + FD Snipping Interactions**, now affected by Fortune: Mushroom Colonies; Sheep 
 
