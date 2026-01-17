@@ -1,5 +1,13 @@
 ![image](https://github.com/user-attachments/assets/1facd49e-2339-4d49-958a-baa6b282764e)
 
+# **Unique Interactions with Vanilla Enchantments**
+There are a few unique interactions with vanilla enchantments that Forager's Insight adds!
+
+## Mending
+Mallets can be enchanted with Mending. In doing so, enchanted Mallets will have unique interactions with some Cracked blocks and right clicking these blocks will cause the Mallet to "repair" them and convert them to a non-cracked equivalent!
+
+## Fire Aspect
+Tappers can be enchanted with Fire Aspect. Fire Aspect enchanted Tappers will more gather Birch Syrup instead of Birch Sap, effectively skipping a step in the Syrup making process. In addition, these enchanted Tappers will harvest faster!
 
 # **Farmhand** 
 A utility enchantment for Hoes, Shears and Knives. Breaking blocks with these tools will cause the drops to go directly into the player inventory. Breaking crops will replant their seed, essentially resetting the crop's stage, and will place all drops directly into the player's inventory. Direct inventory placement also works with Shears Snip interactions (right-clicks.)
