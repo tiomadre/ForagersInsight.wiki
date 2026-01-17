@@ -36,6 +36,8 @@ Oak, Spruce, Dark Oak and Birch. Bountiful Trees are new variants that exist for
 
 **Birch**: Birch functions differently to the other Tree Crops in that it makes use of a new tool called the Tapper. Players can use a Tapper (Flint Knife + Bucket) to tap Birch Trees to extract sap over time. Sap has a few uses like being cookable into syrup or being used to make Slimeballs.
 
+<img width="80" height="96" alt="image" src="https://github.com/user-attachments/assets/5c08a7e3-b65a-44ef-94d0-42cdddca08f4" />
+
 # **Shrub Crops** 
 Shrubs are in-between a flower and tree, while Shrubs have logs, they are thinner and offer 2 Planks instead of 4. At the moment the only Shrub crop is Lilac. Lilac can be broken with a Knife like other Flower Crops but its crop form is only grown by placing Lilac on Rich Soil. 
 
