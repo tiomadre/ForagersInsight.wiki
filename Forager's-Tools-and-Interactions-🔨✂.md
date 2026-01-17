@@ -9,11 +9,11 @@ Mallets have the same tiers as Knives and can be used on the Cutting Board. In a
 
 **Current Interactions**
 
-Crush: Ice Blocks; Stone, Cobblestone, Gravel, Cocoa, Gourds; Sugarcane; Wheat; Sandstone; Glass
+**Crush**: Ice Blocks; Stone, Cobblestone, Gravel, Cocoa, Gourds; Sugarcane; Wheat; Sandstone; Glass
 
-Crack: Brick Blocks to Cracked Bricks Blocks
+**Crack**: Brick Blocks to Cracked Bricks Blocks
 
-Repair (w/ Mending): Anvils and Cracked Bricks
+**Repair (w/ Mending)**: Anvils and Cracked Bricks
 
 # **Handbasket and Collecting**
 A new gathering tool that acts as an additional inventory for certain natural blocks and items as well as Knife and Shear drops. These drops will prioritize going into the Handbasket's inventory instead of the player's main inventory.  All allowed drops are contained within the #handbasket_allowed tag.
