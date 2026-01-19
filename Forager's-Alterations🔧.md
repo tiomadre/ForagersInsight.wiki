@@ -18,23 +18,15 @@ Players will be rewarded with some experience for harvesting mature crops, harve
 
 Additionally, the Bloom effect will cause players to gain at least 1 XP, minimum, when breaking eligible wild crops, grass or when right-click harvesting other harvestables that grant a range of 0-1 XP. Without Bloom these interactions remain a range 0-1 XP. (Added in Blossom n Bloom 2.5)
 
-### **Foraging Experience Sources**
-
-The following interactions grant 0-1 XP:
+## The following interactions grant 0-1 XP:
 
 -Breaking a wild crop or wild flower with a Knife.
 
 -Breaking Grass and receiving Straw.
 
-***
-
-### **Farming Experience Sources**
-
-## The following interactions grant 0-1 XP:
-
 -Snipping from a grown mushroom colony.
 
--Harvesting or Snipping from Bountiful Leaves crops.
+-Harvesting or Snipping from Bountiful Leaves and Hanging Lilac Leaves.
 
 ## The following interactions grant 1-2 XP:
 
@@ -42,7 +34,7 @@ The following interactions grant 0-1 XP:
 
 -Use a bucket on a full Tapper.
 
--Right-click harvestables with an empty hand or Shears. (This excludes Bountiful Leaves and Mushroom Colonies)
+-Other Right-click harvestables with an empty hand or Shears. (excludes Bountiful Leaves, Hanging Lilac Leaves and Mushroom Colonies)
 
 -Milk an adult cow with a bucket. (This will have a cooldown, added in Into the Woods)
 
