@@ -1,6 +1,6 @@
 ![image](https://github.com/user-attachments/assets/09b5a488-f508-4bb5-b6b5-9928b819236e)
 
-Forager's Insight has three main categories of crops. Flowers and Trees and Shrubs. 
+Forager's Insight has two main categories of crops. Flowers and Trees. 
 
 # **Vanilla Flower Crops**
 Rose Bushes, Poppy and Dandelion will function similarly to the crops of Farmer's Delight in how they are obtained, in that they can be broken with a Knife to drop their respective seed and cultivate them. 
@@ -38,11 +38,13 @@ Oak, Spruce, Dark Oak and Birch. Bountiful Trees are new variants that exist for
 
 <img width="80" height="96" alt="image" src="https://github.com/user-attachments/assets/5c08a7e3-b65a-44ef-94d0-42cdddca08f4" />
 
-# **Shrub Crops** 
-Shrubs are in-between a flower and tree, while Shrubs have logs, they are thinner and offer 2 Planks instead of 4. At the moment the only Shrub crop is Lilac. Lilac can be broken with a Knife like other Flower Crops but its crop form is only grown by placing Lilac on Rich Soil. 
+# **Conditional Crops** 
+Conditional Crops are things that become crops only under certain conditions. For example, Lilac is normally a flower but, if players plant it on Rich Soil it can grow into a Lilac Tree. 
 
 **Lilac**: While on Rich Soil, Lilac has a chance per tick to grow into a Lilac Tree, players can also Bone Meal the Lilac while its on Rich Soil to 
 help. Lilac Trees can generate with Blossoming Lilac Leaves, which at maturity can be right clicked to pluck a Lilac Blossom. [Snip](https://github.com/tiomadre/ForagersInsight/wiki/Forager's-Tools-and-Interactions-%F0%9F%94%A8%E2%9C%82#shears-and-snipping) with Shears to gain 2 Lilac Blooms instead.
+
+In addition, Lilac can be broken with a Knife ,like other Flower Crops, to get a Lilac Bloom. 
 
 <img width="240" height="208" alt="image" src="https://github.com/user-attachments/assets/37092bc0-43f2-4098-9f00-5bb9cbc0e33f" />
 
