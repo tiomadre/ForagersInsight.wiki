@@ -70,5 +70,7 @@ In addition, Diffusers can be used Underwater and will slowly restore Breath to 
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/16637496-b75c-42bc-bde0-313e4c460e7c" />
 <img width="160" height="320" alt="image" src="https://github.com/user-attachments/assets/0b56f0f3-fd82-48f5-95d9-f224a76baeb8" />
 
+# **Brushing and Suspicious Litter**
+
 
 
