@@ -39,7 +39,7 @@ Oak, Spruce, Dark Oak and Birch. Bountiful Trees are new variants that exist for
 <img width="80" height="96" alt="image" src="https://github.com/user-attachments/assets/5c08a7e3-b65a-44ef-94d0-42cdddca08f4" />
 
 # **Conditional Crops** 
-Conditional Crops are things that become crops only under certain conditions. For example, Lilac is normally a flower but, if players plant it on Rich Soil it can grow into a Lilac Tree. 
+Conditional Crops are things that become crops only under certain conditions. For example, Lilac is normally a flower, but if players plant it on Rich Soil it can grow into a Lilac Tree. 
 
 **Lilac**: While on Rich Soil, Lilac has a chance per tick to grow into a Lilac Tree, players can also Bone Meal the Lilac while its on Rich Soil to 
 help. Lilac Trees can generate with Blossoming Lilac Leaves, which at maturity can be right clicked to pluck a Lilac Blossom. [Snip](https://github.com/tiomadre/ForagersInsight/wiki/Forager's-Tools-and-Interactions-%F0%9F%94%A8%E2%9C%82#shears-and-snipping) with Shears to gain 2 Lilac Blooms instead.
