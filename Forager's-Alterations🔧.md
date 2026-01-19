@@ -14,7 +14,7 @@ Other recipes like some foodstuffs unique to Farmer's Delight had their recipes 
 
 # **Experience from Foraging & Farming**
 
-Players will be rewarded with some experience for harvesting mature crops, harvesting non-player generated crops or foraging wild crops with a Knife!
+Players will be rewarded with some experience for harvesting mature crops, harvesting non-player generated crops, or foraging wild crops with a Knife!
 
 Additionally, the Bloom effect will cause players to gain at least 1 XP, minimum, when breaking eligible wild crops, grass or when right-click harvesting other harvestables that grant a range of 0-1 XP. Without Bloom these interactions remain a range 0-1 XP. (Added in Blossom n Bloom 2.5)
 
@@ -30,13 +30,13 @@ The following interactions grant 0-1 XP:
 
 ### **Farming Experience Sources**
 
-The following interactions grant 0-1 XP:
+## The following interactions grant 0-1 XP:
 
 -Snipping from a grown mushroom colony.
 
 -Harvesting or Snipping from Bountiful Leaves crops.
 
-The following interactions grant 1-2 XP:
+## The following interactions grant 1-2 XP:
 
 -Harvest mature crops, pumpkins and melons.
 
@@ -44,13 +44,15 @@ The following interactions grant 1-2 XP:
 
 -Right-click harvestables with an empty hand or Shears. (This excludes Bountiful Leaves and Mushroom Colonies)
 
--Milk an adult cow with a bucket.
+-Milk an adult cow with a bucket. (This will have a cooldown, added in Into the Woods)
 
 -Shear adult sheep or chickens.
 
-The following interactions grant 2-3 XP:
+## The following interactions grant 2-3 XP:
 
 -Collect Honey or Shear Honeycomb.
 
-Experience will not be gained from the following: Snipping Sugarcane; Snipping Kelp
+## Experience will not be gained from the following: 
+
+-Snipping Sugarcane or Kelp
 
