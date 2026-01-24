@@ -48,6 +48,6 @@ In addition, Lilac can be broken with a Knife ,like other Flower Crops, to get a
 
 <img width="240" height="208" alt="image" src="https://github.com/user-attachments/assets/37092bc0-43f2-4098-9f00-5bb9cbc0e33f" />
 
-(Coming in Into the Woods: Part 1)
+(Added in Into the Woods: Part 1)
  
 
