@@ -71,6 +71,16 @@ In addition, Diffusers can be used Underwater and will slowly restore Breath to 
 <img width="160" height="320" alt="image" src="https://github.com/user-attachments/assets/0b56f0f3-fd82-48f5-95d9-f224a76baeb8" />
 
 # **Brushing and Suspicious Litter**
+Brushing Suspicious Leaf Litter will grant 2 XP on completion. Rarer loot will grant additional XP, the most being a total of 5 XP for finding a rare Blewit Mushroom.
+
+## Loot Tables and Rarity
+Some Suspicious Leaf Litter loot is dependent on the biome these blocks generate in while other loot is shared across all Leaf Litter regardless of biome. Some of these items are more common than others. Rarities range from 8(most common) to 2 (most rare). 
+
+<img width="279" height="472" alt="image" src="https://github.com/user-attachments/assets/ef8043eb-3c5c-4d12-b548-58b64c6f1515" />
+
+(Added in Into the Woods: Part 1)
+
+
 
 
 
