@@ -1,5 +1,10 @@
 ![image](https://github.com/user-attachments/assets/52422ea7-ada9-4d76-8515-20723d61f828)
 
+# **Tappers and Tapping**
+Tappers are a new tool derived from crafting a Flint Knife with a Bucket! The Tapper can be placed on certain blocks to harvest new materials! 
+
+At the moment the Tapper can be used to harvest Sap from Bountiful Birch Trees, by placing it on a Sappy Birch Log!
+
 # **Mallets and Crushing**
 A new tool that can be used to crush certain blocks and crops. This tool functions like a pickaxe but also has unique right click interactions, allowing players to crush certain blocks or crops, for example players can crush Gravel to guarantee Flint, or crush Wheat into Wheat Flour. 
 
