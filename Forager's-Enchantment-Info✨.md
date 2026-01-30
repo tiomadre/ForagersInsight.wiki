@@ -7,7 +7,7 @@ There are a few unique interactions with vanilla enchantments that Forager's Ins
 Shears can be enchanted with Fortune and doing so allows drops derived from its Snip (right-click) interactions to be affected by Fortune, increasing the chance to drop additional loot!
 
 ## Mending
-Mallets can be enchanted with Mending. In doing so, enchanted Mallets will have unique interactions with some Cracked blocks and shift-right clicking these blocks will cause the Mallet to "repair" them and convert them to a non-cracked equivalent!
+[Mallets](https://github.com/tiomadre/ForagersInsight/wiki/Forager's-Tools-and-Interactions-%F0%9F%94%A8%E2%9C%82#mallets-and-crushing) can be enchanted with Mending. In doing so, enchanted Mallets will have unique interactions with some Cracked blocks and shift-right clicking these blocks will cause the Mallet to "repair" them and convert them to a non-cracked equivalent!
 
 Ex.) Enchanted Mallets can be used to repair Cracked and Damaged Anvils.
 
