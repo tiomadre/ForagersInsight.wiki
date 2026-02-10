@@ -25,8 +25,10 @@ At the moment, the only non Vanilla flower is Roselle! Roselle would generate in
 <img width="48" height="96" alt="image" src="https://github.com/user-attachments/assets/ecd6e419-d693-4cd3-88d8-92022c2ce0bf" />
 <img width="240" height="96" alt="image" src="https://github.com/user-attachments/assets/c9ee9f35-7c3e-4a40-8ec6-da65d79507e7" />
 
-# **Tree Crops** 
-Oak, Spruce, Dark Oak and Birch. Bountiful Trees are new variants that exist for Oak, Dark Oak and Spruce. These variants have a special Bountiful X Leaves block respective to the tree. These Leaves progress in stages with the final stage becoming pickable by hand and dropping 1 of its respective crop. Players can instead Snip with Shears to guarantee 2 drops of the respective crop, plus extra if enchanted with Fortune.
+# **Tree Crops aka Bountiful Tree variants** 
+Bountiful Trees are new variants that exist for Oak, Dark Oak, Birch and Spruce. These variants have new Log or Leaves block variants respective to the tree. These variants generate in the same biomes their non-Bountiful forms exist in and players can grow these Bountiful variants by placing their respective sapling on Rich Soil to grow.
+
+Bountiful Leaves (in respect to Oak, Dark Oak and Spruce) progress in stages with the final stage becoming harvestable by hand and dropping 1 of its respective crop. Players can instead Snip with Shears to guarantee 2 drops of the respective crop, plus extra if enchanted with Fortune.
 
 **Bountiful Oak**: Right click Mature Bountiful Oak Leaves to pluck an Apple. Snip with Shears (right click) to get 2 Apples instead.
 
@@ -34,7 +36,7 @@ Oak, Spruce, Dark Oak and Birch. Bountiful Trees are new variants that exist for
 
 **Bountiful Spruce**: Right click Bountiful Spruce Tips to pluck a Spruce Tip. Snip with Shears to get 2 Spruce Tips instead.
 
-**Birch**: Birch functions differently to the other Tree Crops in that it makes use of a new tool called the Tapper. Players can use a Tapper (Flint Knife + Bucket) to tap Birch Trees to extract sap over time. Sap has a few uses like being cookable into syrup or being used to make Slimeballs.
+**Bountiful Birch**: Birch functions differently to the other Tree Crops in that it has a new Sappy Birch Log that generates in its Bountiful Tree variant. Use a Tapper on a Sappy Birch Log to harvest sap over time. At "maturity", players can click a full Tapper with a Bucket to harvest a Birch Sap Bucket.
 
 <img width="80" height="96" alt="image" src="https://github.com/user-attachments/assets/5c08a7e3-b65a-44ef-94d0-42cdddca08f4" />
 
@@ -44,7 +46,7 @@ Conditional Crops are things that become crops only under certain conditions. Fo
 **Lilac**: While on Rich Soil, Lilac has a chance per tick to grow into a Lilac Tree, players can also Bone Meal the Lilac while its on Rich Soil to 
 help. Lilac Trees can generate with Blossoming Lilac Leaves, which at maturity can be right clicked to pluck a Lilac Blossom. [Snip](https://github.com/tiomadre/ForagersInsight/wiki/Forager's-Tools-and-Interactions-%F0%9F%94%A8%E2%9C%82#shears-and-snipping) with Shears to gain 2 Lilac Blooms instead.
 
-In addition, Lilac can be broken with a Knife ,like other Flower Crops, to get a Lilac Bloom. 
+In addition, Blossoming Lilac Leaves have a chance to drop Lilac when broken and Lilac can be broken with a Knife or chopped on a Cutting Board to get a Lilac Bloom. 
 
 <img width="240" height="208" alt="image" src="https://github.com/user-attachments/assets/37092bc0-43f2-4098-9f00-5bb9cbc0e33f" />
 
