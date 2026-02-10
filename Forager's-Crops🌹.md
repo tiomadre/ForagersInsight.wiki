@@ -34,7 +34,7 @@ Bountiful Leaves (in respect to Oak, Dark Oak and Spruce) progress in stages wit
 <img width="634" height="540" alt="image" src="https://github.com/user-attachments/assets/1929b0b2-a9b7-482c-8f4d-ddc62bb2e493" />
 
 
-**Bountiful Dark Oak**: Right click Mature Bountiful Dark Oak Leaves to pluck a Black Acorn. Snip with Shears to get 2 Black Acorns instead.
+**Bountiful Dark Oak**: Right click Mature Bountiful Dark Oak Leaves to pluck a Black Acorn. Snip with Shears to get 2 Black Acorns instead.    
 <img width="634" height="540" alt="image" src="https://github.com/user-attachments/assets/521e6450-0383-4370-9e10-7b881111a30b" />
 
 
