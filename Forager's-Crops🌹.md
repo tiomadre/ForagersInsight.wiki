@@ -31,24 +31,30 @@ Bountiful Trees are new variants that exist for Oak, Dark Oak, Birch and Spruce.
 Bountiful Leaves (in respect to Oak, Dark Oak and Spruce) progress in stages with the final stage becoming harvestable by hand and dropping 1 of its respective crop. Players can instead Snip with Shears to guarantee 2 drops of the respective crop, plus extra if enchanted with Fortune.
 
 **Bountiful Oak**: Right click Mature Bountiful Oak Leaves to pluck an Apple. Snip with Shears (right click) to get 2 Apples instead.
+<img width="634" height="540" alt="image" src="https://github.com/user-attachments/assets/1929b0b2-a9b7-482c-8f4d-ddc62bb2e493" />
+
 
 **Bountiful Dark Oak**: Right click Mature Bountiful Dark Oak Leaves to pluck a Black Acorn. Snip with Shears to get 2 Black Acorns instead.
+<img width="634" height="540" alt="image" src="https://github.com/user-attachments/assets/521e6450-0383-4370-9e10-7b881111a30b" />
+
 
 **Bountiful Spruce**: Right click Bountiful Spruce Tips to pluck a Spruce Tip. Snip with Shears to get 2 Spruce Tips instead.
+<img width="634" height="540" alt="image" src="https://github.com/user-attachments/assets/bd036ccd-0b2b-4fc9-813b-e7d5c192d985" />
+
 
 **Bountiful Birch**: Birch functions differently to the other Tree Crops in that it has a new Sappy Birch Log that generates in its Bountiful Tree variant. Use a Tapper on a Sappy Birch Log to harvest sap over time. At "maturity", players can click a full Tapper with a Bucket to harvest a Birch Sap Bucket.
+<img width="634" height="540" alt="image" src="https://github.com/user-attachments/assets/bea6a594-0626-43ae-a303-24028fb673a4" />
 
-<img width="80" height="96" alt="image" src="https://github.com/user-attachments/assets/5c08a7e3-b65a-44ef-94d0-42cdddca08f4" />
 
 # **Conditional Crops** 
 Conditional Crops are things that become crops only under certain conditions. For example, Lilac is normally a flower, but if players plant it on Rich Soil it can grow into a Lilac Tree. 
 
 **Lilac**: While on Rich Soil, Lilac has a chance per tick to grow into a Lilac Tree, players can also Bone Meal the Lilac while its on Rich Soil to 
-help. Lilac Trees can generate with Blossoming Lilac Leaves, which at maturity can be right clicked to pluck a Lilac Blossom. [Snip](https://github.com/tiomadre/ForagersInsight/wiki/Forager's-Tools-and-Interactions-%F0%9F%94%A8%E2%9C%82#shears-and-snipping) with Shears to gain 2 Lilac Blooms instead.
+help. Lilac Trees can generate with Blossoming Lilac Leaves, which produce Hanging Lilac Leaves beneath itself, that at maturity can be right clicked to pluck a Lilac Blossom. [Snip](https://github.com/tiomadre/ForagersInsight/wiki/Forager's-Tools-and-Interactions-%F0%9F%94%A8%E2%9C%82#shears-and-snipping) with Shears to gain 2 Lilac Blooms instead.
 
 In addition, Blossoming Lilac Leaves have a chance to drop Lilac when broken and Lilac can be broken with a Knife or chopped on a Cutting Board to get a Lilac Bloom. 
 
-<img width="240" height="208" alt="image" src="https://github.com/user-attachments/assets/37092bc0-43f2-4098-9f00-5bb9cbc0e33f" />
+<img width="634" height="540" alt="image" src="https://github.com/user-attachments/assets/ccbd4d45-4c54-4f7e-a61b-12fd6be2fa9a" />
 
 (Added in Into the Woods: Part 1)
  
