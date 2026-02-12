@@ -14,6 +14,8 @@ An example being Rose Cordial gives Regeneration and Forest Elixir giving Health
 
 # **Auspicious Stew**
 
-Auspicious Stew is a new dish that is somewhat similar to Suspicious Stew , except it can only grant a Beneficial Effect.
+Auspicious Stew is a new dish that is somewhat similar to Suspicious Stew , except it can only grant a Beneficial Effect. The recipe also calls for Blewit Mushrooms instead of Red or Brown.
 
 By interchanging ingredients in the recipe (Spruce Tip; Rose Petal; Lilac Bloom; Roselle Petal) players can get one of the following effects: Regeneration, Bloom, Health Boost or Resistance.
+
+(This was added in Into the Woods)
