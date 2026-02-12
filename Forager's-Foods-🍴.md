@@ -11,3 +11,9 @@ In addition, Cocoa Beans will be able to be crushed to get Cocoa Powder and Rabb
 Tonics are a new type of drink that (TonicItem) applies the Medicinal Effect. Tonics also employ a unique secondary effect not shared with other Tonics.
 
 An example being Rose Cordial gives Regeneration and Forest Elixir giving Health Boost.
+
+# **Auspicious Stew**
+
+Auspicious Stew is a new dish that is somewhat similar to Suspicious Stew , except it can only grant a Beneficial Effect.
+
+By interchanging ingredients in the recipe (Spruce Tip; Rose Petal; Lilac Bloom; Roselle Petal) players can get one of the following effects: Regeneration, Bloom, Health Boost or Resistance.
