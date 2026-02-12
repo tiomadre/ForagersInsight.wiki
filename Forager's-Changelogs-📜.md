@@ -11,7 +11,7 @@ Players can find individual logs for each patch below.
 
 [**Into the Woods** (3.0) (**_Current_**)](https://modrinth.com/mod/foragers-insight/version/1.20.1-3.0(ITW))
 
-[**Blossom n Bloom** (2.5)](https://modrinth.com/mod/foragers-insight/version/1.20.1-2.5(BnB))
+_[**Blossom n Bloom** (2.5)](https://modrinth.com/mod/foragers-insight/version/1.20.1-2.5(BnB))_
 
 [_**Blossom n Bloom** (2.0)_](https://modrinth.com/mod/foragers-insight/version/1.20.1-2.0(BnB))
 
