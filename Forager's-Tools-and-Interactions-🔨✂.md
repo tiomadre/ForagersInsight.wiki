@@ -18,6 +18,8 @@ Mallets have the same tiers as Knives and can be used on the Cutting Board. In a
 
 **Crack**: Brick Blocks to Cracked Bricks Blocks
 
+**Condense**: Condensed Sand; Condensed Dirt (added in ITW:Part 2)
+
 **Repair (w/ Mending)**: Anvils and Cracked Bricks
 
 # **Handbasket and Collecting**
