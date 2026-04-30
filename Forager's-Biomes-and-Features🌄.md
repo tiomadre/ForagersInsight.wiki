@@ -7,6 +7,6 @@ Dark Woodlands
 
 **FEATURES**
 
-Suspicous Litter
+Suspicious Litter
 
 Fallen Trees 
