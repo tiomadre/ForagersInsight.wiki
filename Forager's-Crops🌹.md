@@ -25,10 +25,8 @@ At the moment, the only non Vanilla flower is Roselle! Roselle would generate in
 <img width="48" height="96" alt="image" src="https://github.com/user-attachments/assets/ecd6e419-d693-4cd3-88d8-92022c2ce0bf" />
 <img width="240" height="96" alt="image" src="https://github.com/user-attachments/assets/c9ee9f35-7c3e-4a40-8ec6-da65d79507e7" />
 
-# **Tree Crops aka Bountiful Tree variants** 
-Bountiful Trees are new variants that exist for Oak, Dark Oak, Birch and Spruce. These variants have new Log or Leaves block variants respective to the tree. These variants generate in the same biomes their non-Bountiful forms exist in and players can grow these Bountiful variants by placing their respective sapling on Rich Soil to grow.
-
-Bountiful Leaves (in respect to Oak, Dark Oak and Spruce) progress in stages with the final stage becoming harvestable by hand and dropping 1 of its respective crop. Players can instead Snip with Shears to guarantee 2 drops of the respective crop, plus extra if enchanted with Fortune.
+# **Bountiful Trees** 
+Bountiful Trees are new variants of existing trees. These variants have new Log or Leaves block variants respective to the tree. These variants generate in the same biomes their non-Bountiful forms exist in and players can grow these Bountiful variants by placing their respective sapling on Rich Soil to grow.
 
 **Bountiful Oak**: Right click Mature Bountiful Oak Leaves to pluck an Apple. Snip with Shears (right click) to get 2 Apples instead.
 <img width="634" height="540" alt="image" src="https://github.com/user-attachments/assets/1929b0b2-a9b7-482c-8f4d-ddc62bb2e493" />
@@ -45,10 +43,6 @@ Bountiful Leaves (in respect to Oak, Dark Oak and Spruce) progress in stages wit
 **Bountiful Birch**: Birch functions differently to the other Tree Crops in that it has a new Sappy Birch Log that generates in its Bountiful Tree variant. Use a Tapper on a Sappy Birch Log to harvest sap over time. At "maturity", players can click a full Tapper with a Bucket to harvest a Birch Sap Bucket.
 <img width="634" height="540" alt="image" src="https://github.com/user-attachments/assets/bea6a594-0626-43ae-a303-24028fb673a4" />
 
-
-# **Conditional Crops** 
-Conditional Crops are things that become crops only under certain conditions. For example, Lilac is normally a flower, but if players plant it on Rich Soil it can grow into a Lilac Tree. 
-
 **Lilac**: While on Rich Soil, Lilac has a chance per tick to grow into a Lilac Tree, players can also Bone Meal the Lilac while its on Rich Soil to 
 help. Lilac Trees can generate with Blossoming Lilac Leaves, which produce Hanging Lilac Leaves beneath itself, that at maturity can be right clicked to pluck a Lilac Blossom. [Snip](https://github.com/tiomadre/ForagersInsight/wiki/Forager's-Tools-and-Interactions-%F0%9F%94%A8%E2%9C%82#shears-and-snipping) with Shears to gain 2 Lilac Blooms instead.
 
@@ -57,5 +51,22 @@ In addition, Blossoming Lilac Leaves have a chance to drop Lilac when broken and
 <img width="634" height="540" alt="image" src="https://github.com/user-attachments/assets/ccbd4d45-4c54-4f7e-a61b-12fd6be2fa9a" />
 
 (Added in Into the Woods: Part 1)
+
+# **Fungus Crops** 
+
+Wall Mushroom Colonies: A new type of colony for familiar faces! Wall colonies function exactly like a standard Mushroom Colony does, except it grows on the sides of suitable blocks like Rich Soil or Hollow Logs.
+
+<img width="634" height="540" alt="image" src="https://github.com/user-attachments/assets/6c3c0343-2d32-469b-9d09-0840b194197b" />
+
+**Blewit Mushroom**: A new mushroom that can only be found from brushing Suspicious Litter in forested biomes. This Mushroom can be grow placed like a normal mushroom and be grown into colonies!
+
+<img width="240" height="96" alt="image" src="https://github.com/user-attachments/assets/b5e265dd-913f-4dc1-8d97-66e0701f0deb" />
+
+
+**Tinder Conk**: A new fungus that grows and generates on Sappy Birch Trees. Harvest a mature fungus to acquire a Tinder Conk and Tinder Conk Spores, place these on Sappy Birch Blocks to grow a new fungus.
+
+<img width="634" height="540" alt="image" src="https://github.com/user-attachments/assets/2a1262a9-4e99-490c-a631-2b0497306dca" />
+
+
  
 
