@@ -58,14 +58,20 @@ Wall Mushroom Colonies: A new type of colony for familiar faces! Wall colonies f
 
 <img width="634" height="540" alt="image" src="https://github.com/user-attachments/assets/6c3c0343-2d32-469b-9d09-0840b194197b" />
 
+(Added in Into the Woods: Part 2)
+
 **Blewit Mushroom**: A new mushroom that can only be found from brushing Suspicious Litter in forested biomes. This Mushroom can be grow placed like a normal mushroom and be grown into colonies!
 
 <img width="240" height="96" alt="image" src="https://github.com/user-attachments/assets/b5e265dd-913f-4dc1-8d97-66e0701f0deb" />
+
+(Added in Into the Woods: Part 2)
 
 
 **Tinder Conk**: A new fungus that grows and generates on Sappy Birch Trees. Harvest a mature fungus to acquire a Tinder Conk and Tinder Conk Spores, place these on Sappy Birch Blocks to grow a new fungus.
 
 <img width="634" height="540" alt="image" src="https://github.com/user-attachments/assets/2a1262a9-4e99-490c-a631-2b0497306dca" />
+
+(Added in Into the Woods: Part 2)
 
 
  
