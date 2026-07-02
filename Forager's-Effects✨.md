@@ -21,10 +21,17 @@ A new effect obtained from a new class of Drinks called [Tonics](https://github.
 
 <img width="180" height="180" alt="image" src="https://github.com/user-attachments/assets/99008adc-c692-42a6-b8a0-49dd9e84fef5" />
 
-# **Odorous** 
-A new effect only acquired through use of the Diffuser. Odorous causes a unit to smell and any nearby mobs will flee from the player. Hostile units will also avoid striking the player.
 
-<img width="180" height="180" alt="image" src="https://github.com/user-attachments/assets/7838d6ad-8039-44a5-9af0-9a92a1beacd1" />
+# **Stuck** 
+A new effect acquired when walking over certain Birch Sap related objects, particularly Sap Splotches and Sap Traps. Stuck causes the player to literally be stuck in place, becoming unable to move or jump!
+
+<img width="180" height="180" alt="image" src="https://github.com/user-attachments/assets/37c3bfa0-623d-4d89-b590-bda414cddd4b" />
+
+# **Sticky Resistance** 
+A new effect that grants immunity from the Stuck Effect.
+
+<img width="180" height="180" alt="image" src="https://github.com/user-attachments/assets/2b1415c4-9ba6-48f7-be3c-2ce9b764ce9d" />
+
 
 
 
