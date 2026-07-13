@@ -7,6 +7,8 @@ A new effect that increases all experience gained by 20% and reduces the experie
 
 Bloom will also increase the minimum Foraging experience to 1 as opposed to a range of 0-1.(Added in Blossom n Bloom 2.5)
 
+Bloom now also will cause Odorous to tick down faster when it is applied to a unit with Odorous.
+
 
 <img width="180" height="180" alt="image" src="https://github.com/user-attachments/assets/8c44f7c6-45a7-460f-8cf9-4a4f00fa39e2" />
 
