@@ -1,11 +1,11 @@
 ![image](https://github.com/user-attachments/assets/52422ea7-ada9-4d76-8515-20723d61f828)
 
-# **Tappers and Tapping**
+# **Tappers**
 Tappers are a new tool derived from crafting a Flint Knife with a Bucket! The Tapper can be placed on certain blocks to harvest new materials! 
 
 At the moment the Tapper can be used to harvest Sap from Bountiful Birch Trees, by placing it on a Sappy Birch Log!
 
-# **Mallets and Crushing**
+# **Mallets**
 A new tool that can be used to crush certain blocks and crops. This tool functions like a pickaxe but also has unique right click interactions, allowing players to crush certain blocks or crops, for example players can crush Gravel to guarantee Flint, or crush Wheat into Wheat Flour. 
 
 Mallets have the same tiers as Knives and can be used on the Cutting Board. In addition, crushing things on the Cutting Board will give more than just crushing a block in the world. 
@@ -22,7 +22,7 @@ Mallets have the same tiers as Knives and can be used on the Cutting Board. In a
 
 **Repair (w/ Mending)**: Anvils and Cracked Bricks
 
-# **Handbasket and Collecting**
+# **Handbasket**
 A new gathering tool that acts as an additional inventory for certain natural blocks and items as well as Knife and Shear drops. These drops will prioritize going into the Handbasket's inventory instead of the player's main inventory.  All allowed drops are contained within the #handbasket_allowed tag.
 
 In addition, Handbaskets will rustle when collecting an item. The Handbasket's sprite also will change when it has no more unique slots left to fill.
@@ -30,7 +30,7 @@ In addition, Handbaskets will rustle when collecting an item. The Handbasket's s
 <img width="256" height="128" alt="image" src="https://github.com/user-attachments/assets/fd42adb5-87b2-4ff4-a12b-b13c4ca76108" />
 <img width="176" height="166" alt="image" src="https://github.com/user-attachments/assets/45a13ae5-d19b-434d-a470-ddc2d79230f6" />
 
-# **Shears and Snipping**
+# **Shears**
 A familiar tool with a new early game tier in Flint Shears, as well as new Snipping (right-click) interactions! In addition, Fortune will now benefit all old and new Snipping interactions.
 
 Shears can also be used on some things that normally use regular right-hand interactions like picking Berry Bushes or Tomatoes. Snipping these will instead grant the **max** possible harvest and allows them to be affected by Fortune!
@@ -45,7 +45,7 @@ Shears can also be used on some things that normally use regular right-hand inte
 
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/d2562928-af06-455d-9f9a-9272529da67d" />
 
-# **Diffuser and Scents**
+# **Diffuser**
 Players can craft Copper Ingots, Honeycomb and a Torch to make a Diffuser. Diffusers have 4 input slots. The top input can take 1 of either Honeycomb or a Birch Sap Bottle, respectively increasing the Scent Radius or Duration by 20%. 
 
 The row of three inputs can intake aromatic items, certain combinations produce a Scent. Players know they have a possible scent when a Scent Icon appears in the output slot. 
@@ -92,10 +92,10 @@ Players can craft any Boots with 1-3 Honeycomb allowing the Boots to be waxed. W
 
 Walking and stepping on something that would have applied Stuck will reduce the remaining steps left.
 
-# **Strop and Repairing**
+# **Strop**
 Strops are a new tool made from iron and leather that is used to repair items on the go. When held in the off-hand, the Strop will repair any damaged item in the main-hand when right click is held down.
 
-# **Sap Traps and Stuck**
+# **Sap Traps**
 Sap Traps are a new placeable block that will break when the first entity or player walks on it and applying the Stuck Effect to them for a short while. 
 
 In addition, Sap Traps can be used to bait certain small mobs like Rabbits and Chickens. Right clicking a Sap Trap with a Dandelion Root for example will apply the "bait" item and lure the nearby appropriate mob. Baited mobs also have Stuck applied for a lengthened duration.
