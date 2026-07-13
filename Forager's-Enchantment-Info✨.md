@@ -29,3 +29,4 @@ I: 2s stun, 12s target cooldown
 II: 2.5s stun, 11s target cooldown
 
 III: 3s stun, 10s target cooldown
+(This has been removed in Into the Woods, Part 2)
