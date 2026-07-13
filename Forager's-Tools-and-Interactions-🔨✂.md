@@ -1,10 +1,5 @@
 ![image](https://github.com/user-attachments/assets/52422ea7-ada9-4d76-8515-20723d61f828)
 
-# **Waxing Boots**
-Players can craft any Boots with 1-3 Honeycomb allowing the Boots to be waxed. Waxed Boots will grant Sticky Resistance for a set amount of steps depending on how much Honeycomb was used. 
-
-Walking and stepping on something that would have applied Stuck will reduce the remaining steps left.
-
 # **Tappers and Tapping**
 Tappers are a new tool derived from crafting a Flint Knife with a Bucket! The Tapper can be placed on certain blocks to harvest new materials! 
 
@@ -92,6 +87,18 @@ Some Suspicious Leaf Litter loot is dependent on the biome these blocks generate
 
 (Added in Into the Woods: Part 1)
 
+# **Waxing Boots**
+Players can craft any Boots with 1-3 Honeycomb allowing the Boots to be waxed. Waxed Boots will grant Sticky Resistance for a set amount of steps depending on how much Honeycomb was used. 
+
+Walking and stepping on something that would have applied Stuck will reduce the remaining steps left.
+
+# **Strop and Repairing**
+Strops are a new tool made from iron and leather that is used to repair items on the go. When held in the off-hand, the Strop will repair any damaged item in the main-hand when right click is held down.
+
+# **Sap Traps and Stuck**
+Sap Traps are a new placeable block that will break when the first entity or player walks on it and applying the Stuck Effect to them for a short while. 
+
+In addition, Sap Traps can be used to bait certain small mobs like Rabbits and Chickens. Right clicking a Sap Trap with a Dandelion Root for example will apply the "bait" item and lure the nearby appropriate mob. Baited mobs also have Stuck applied for a lengthened duration.
 
 
 
