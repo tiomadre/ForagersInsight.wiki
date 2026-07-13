@@ -21,6 +21,10 @@ A new effect obtained from a new class of Drinks called [Tonics](https://github.
 
 <img width="180" height="180" alt="image" src="https://github.com/user-attachments/assets/99008adc-c692-42a6-b8a0-49dd9e84fef5" />
 
+# **Odorous** 
+A new effect that makes the affected unit stinky, causing nearby mobs to flee them. Odorous also has some counter play, the following all cause Odorous to tick down faster: walking through flowers; being in water; having Bloom active.
+
+<img width="200" height="180" alt="image" src="https://github.com/user-attachments/assets/5f22e9e0-abc7-4447-9d47-26fc31da19e8" />
 
 # **Stuck** 
 A new effect acquired when walking over certain Birch Sap related objects, particularly Sap Splotches and Sap Traps. Stuck causes the player to literally be stuck in place, becoming unable to move or jump!
