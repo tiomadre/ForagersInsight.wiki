@@ -1,5 +1,10 @@
 ![image](https://github.com/user-attachments/assets/52422ea7-ada9-4d76-8515-20723d61f828)
 
+# **Waxing Boots**
+Players can craft any Boots with 1-3 Honeycomb allowing the Boots to be waxed. Waxed Boots will grant Sticky Resistance for a set amount of steps depending on how much Honeycomb was used. 
+
+Walking and stepping on something that would have applied Stuck will reduce the remaining steps left.
+
 # **Tappers and Tapping**
 Tappers are a new tool derived from crafting a Flint Knife with a Bucket! The Tapper can be placed on certain blocks to harvest new materials! 
 
