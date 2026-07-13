@@ -1,5 +1,7 @@
 ![image](https://github.com/user-attachments/assets/1facd49e-2339-4d49-958a-baa6b282764e)
 
+Forager's Insight adds a couple of new effects, which are explained below.
+
 # **Bloom**
 A new effect that increases all experience gained by 20% and reduces the experience cost of actions that use it by 20%, like Anvils and Enchanting.
 
