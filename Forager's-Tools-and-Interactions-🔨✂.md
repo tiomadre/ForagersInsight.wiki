@@ -93,6 +93,8 @@ Walking and stepping on something that would have applied Stuck will reduce the 
 # **Strop**
 Strops are a new tool made from iron and leather that is used to repair items on the go. When held in the off-hand, the Strop will repair any damaged item in the main-hand when right click is held down.
 
+<img width="160" height="160" alt="image" src="https://github.com/user-attachments/assets/4b300650-d17c-4586-85b1-20a0534f6fb4" />
+
 # **Sap Traps**
 Sap Traps are a new placeable block that will break when the first entity or player walks on it and applying the Stuck Effect to them for a short while. 
 
