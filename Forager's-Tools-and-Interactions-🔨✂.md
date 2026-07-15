@@ -57,21 +57,15 @@ Unenhanced Scents last 10 mins and permeate from the Diffuser in a 10 block radi
 **Scents**
 * Rosey (gives Regeneration) 
 
-[Recipe: Rose Petal; Rose Petal; Rose Petal]
-
 * Floral (gives Bloom)  
-
-[Recipe: Rose Petal; Roselle Petal; Lilac (pre-Into the Woods) / Lilac Bloom] (changed in Into the Woods)
 
 * Coniferous (gives Resistance) 
 
-[Recipe: Spruce Tip; Spruce Tip; Spruce Tip]
-
 * Foul (gives Odorous)  
 
-[Recipe: Organic Compost; Organic Compost; Organic Compost]
+Each Scent also has a rank "II" of itself that is enhanced with longer duration or more powerful effect. These have a different recipe.
 
-In addition, Diffusers can be used Underwater and will slowly restore Breath to players within its Scent radius.
+In addition, Diffusers that are active underwater will slowly restore Breath to players within its Scent radius.
 
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/31060094-75b1-4eca-894e-490b73f83e2c" />
 <img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/16637496-b75c-42bc-bde0-313e4c460e7c" />
@@ -83,7 +77,7 @@ Brushing Suspicious Leaf Litter will grant 2 XP on completion. Rarer loot will g
 ## Loot Tables and Rarity
 Some Suspicious Leaf Litter loot is dependent on the biome these blocks generate in while other loot is shared across all Leaf Litter regardless of biome. Some of these items are more common than others. Rarities range from 8(most common) to 2 (most rare). 
 
-<img width="643" height="615" alt="image" src="https://github.com/user-attachments/assets/222edc91-0530-4e9a-b0bf-bb8dc4d10314" />
+<img width="622" height="540" alt="image" src="https://github.com/user-attachments/assets/b614ed40-1bba-4021-b086-f363bf055ec6" />
 
 # **Waxing Boots**
 Players can craft any Boots with 1-3 Honeycomb allowing the Boots to be waxed. Waxed Boots will grant Sticky Resistance for a set amount of steps depending on how much Honeycomb was used. 
