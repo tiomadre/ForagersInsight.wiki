@@ -18,6 +18,7 @@ Forager's Insight will add new biomes and features.
 
 **Puddles**: A new biome feature that generates in all forested biomes. These are small puddles that consist of waterlogged Shallow Dirt and a ring of Grass Blocks that may have Grass or Skunk Cabbage on it.
 
+**Sap Splotch**: A new feature that generates in Birch Forests around Sappy Birch Trees. Sap Splotches instantly break and apply Stuck for a short duration when walked over. These can be avoided, broken or used to fill a Glass Bottle and get a Birch Sap Bottle.
 
 ***
 
