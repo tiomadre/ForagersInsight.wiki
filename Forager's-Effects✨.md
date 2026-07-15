@@ -1,14 +1,13 @@
 ![image](https://github.com/user-attachments/assets/1facd49e-2339-4d49-958a-baa6b282764e)
 
-Forager's Insight adds a couple of new effects, which are explained below.
+**Forager's Insight adds a couple of new effects. Please refer to the explanations below for what each effect does.**
 
 # **Bloom**
 A new effect that increases all experience gained by 20% and reduces the experience cost of actions that use it by 20%, like Anvils and Enchanting.
 
 Bloom will also increase the minimum Foraging experience to 1 as opposed to a range of 0-1.(Added in Blossom n Bloom 2.5)
 
-Bloom now also will cause Odorous to tick down faster when it is applied to a unit with Odorous.
-
+Bloom now also will cause Odorous to tick down faster when it is applied to a unit with Odorous. (Added in Into the Woods, Part 2)
 
 <img width="180" height="180" alt="image" src="https://github.com/user-attachments/assets/8c44f7c6-45a7-460f-8cf9-4a4f00fa39e2" />
 
