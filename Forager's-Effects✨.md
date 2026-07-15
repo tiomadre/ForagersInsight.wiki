@@ -12,14 +12,6 @@ Bloom now also will cause Odorous to tick down faster when it is applied to a un
 
 <img width="180" height="180" alt="image" src="https://github.com/user-attachments/assets/8c44f7c6-45a7-460f-8cf9-4a4f00fa39e2" />
 
-
-# **Chilled** 
-A new effect obtained from chilled and frozen foods. Chilled will extend the duration of any beneficial effects on the player for its duration, essentially freezing them for a duration.
-
-**This effect is not used in the most recent versions and may be subject to removal or change due to change in content direction.** ( Unused in Tip n Tap 1.0 and beyond)
-
-<img width="180" height="180" alt="image" src="https://github.com/user-attachments/assets/99cfe47f-7ef8-4727-bcb7-c6131e6eb9c1" />
-
 # **Medicinal**
 A new effect obtained from a new class of Drinks called [Tonics](https://github.com/tiomadre/ForagersInsight/wiki/Forager's-Foods-%F0%9F%8D%B4#tonics). Medicinal makes the player immune to the application of Poison and Wither. If these effects are on the player when Medicinal is applied, the effects are removed and the player is healed per effect removed.
 
