@@ -72,10 +72,10 @@ In addition, Diffusers that are active underwater will slowly restore Breath to 
 <img width="160" height="320" alt="image" src="https://github.com/user-attachments/assets/0b56f0f3-fd82-48f5-95d9-f224a76baeb8" />
 
 # **Brushing and Suspicious Litter**
-Brushing Suspicious Leaf Litter will grant 2 XP on completion. Rarer loot will grant additional XP, the most being a total of 5 XP for finding a rare Blewit Mushroom.
+Brushing Suspicious Leaf Litter will grant 2 XP on completion. Rarer loot will grant additional 1-3 additional XP, the most being a total of 5 XP for finding a rare Blewit Mushroom.
 
 ## Loot Tables and Rarity
-Some Suspicious Leaf Litter loot is dependent on the biome these blocks generate in while other loot is shared across all Leaf Litter regardless of biome. Some of these items are more common than others. Rarities range from 8(most common) to 2 (most rare). 
+Some Suspicious Leaf Litter loot is dependent on the biome these blocks generate in while other loot is shared across all Leaf Litter regardless of biome. Some of these items are more common than others. Rarities range from 8(most common) to 2 (most rare). Using a Brush enchanted with [Luck of the Trees](https://github.com/tiomadre/ForagersInsight/wiki/Forager's-Tools-and-Interactions-%F0%9F%94%A8%E2%9C%82#shears) will also alter the loot tables to your benefit.
 
 <img width="622" height="540" alt="image" src="https://github.com/user-attachments/assets/b614ed40-1bba-4021-b086-f363bf055ec6" />
 
