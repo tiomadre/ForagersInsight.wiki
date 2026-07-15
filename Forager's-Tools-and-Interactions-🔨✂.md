@@ -83,9 +83,7 @@ Brushing Suspicious Leaf Litter will grant 2 XP on completion. Rarer loot will g
 ## Loot Tables and Rarity
 Some Suspicious Leaf Litter loot is dependent on the biome these blocks generate in while other loot is shared across all Leaf Litter regardless of biome. Some of these items are more common than others. Rarities range from 8(most common) to 2 (most rare). 
 
-<img width="279" height="472" alt="image" src="https://github.com/user-attachments/assets/ef8043eb-3c5c-4d12-b548-58b64c6f1515" />
-
-(Added in Into the Woods: Part 1)
+<img width="643" height="615" alt="image" src="https://github.com/user-attachments/assets/222edc91-0530-4e9a-b0bf-bb8dc4d10314" />
 
 # **Waxing Boots**
 Players can craft any Boots with 1-3 Honeycomb allowing the Boots to be waxed. Waxed Boots will grant Sticky Resistance for a set amount of steps depending on how much Honeycomb was used. 
