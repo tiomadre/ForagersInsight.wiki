@@ -12,7 +12,7 @@ Forager's Insight will add new biomes and features.
 
 # **BIOME FEATURES**
 
-**Suspicious Litter**: A brushable block similar to Suspicious Sand or Dirt that reveals loot specific to the biome when Brushed. This grants XP when brushed.
+**Suspicious Litter**: A new block similar to Suspicious Sand or Dirt that reveals biome specific loot when [Brushed](https://github.com/tiomadre/ForagersInsight/wiki/Forager's-Tools-and-Interactions-%F0%9F%94%A8%E2%9C%82#brushing-and-suspicious-litter). This grants XP when brushed.
 
 **Fallen Trees**: A new biome feature that generates in all forested biomes but has a higher chance to generate in Birch Forests and Dark Woodlands. These "trees" consist of Hollow Logs, which may generate with Mushrooms or Mushroom Colonies on them. 
 
