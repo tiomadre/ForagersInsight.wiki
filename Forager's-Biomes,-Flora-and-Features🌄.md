@@ -10,19 +10,21 @@ Forager's Insight will add new biomes and features.
 
 ***
 
-**FEATURES**
+# **BIOME FEATURES**
 
-Suspicious Litter
+**Suspicious Litter**: A brushable block similar to Suspicious Sand or Dirt that reveals loot specific to the biome when Brushed. This grants XP when brushed.
 
-Fallen Trees 
+**Fallen Trees**: A new biome feature that generates in all forested biomes but has a higher chance to generate in Birch Forests and Dark Woodlands. These "trees" consist of Hollow Logs, which may generate with Mushrooms or Mushroom Colonies on them. 
+
+**Puddles**: A new biome feature that generates in all forested biomes. These are small puddles that consist of waterlogged Shallow Dirt and a ring of Grass Blocks that may have Grass or Skunk Cabbage on it.
 
 
 ***
 
-**FLORA**
+# **FLORA**
 
 Ghost Pipes: A new flora that grows near Fallen Trees if they generate with Mushrooms on them. Ghost Pipes exude a soft light and can be used to craft Glow Frames and Ghost Pipe Torches!
 
-Woodland Fern: A new foliage akin to Grass or Ferns. These are replaced by other flora or blocks when placed on top of them. At the moment nothing special.
+Woodland Fern: A new fern akin to Grass or Ferns. These are replaced by other flora or blocks when placed on top of them. At the moment nothing special.
 
 Skunk Cabbage: A new flora that generates around Puddles. When walked over they apply the Odorous Effect. These can be used in the Diffuser.
