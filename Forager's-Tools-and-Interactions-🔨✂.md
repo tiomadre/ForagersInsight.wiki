@@ -45,31 +45,31 @@ Shears can also be used on some things that normally use regular right-hand inte
 
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/d2562928-af06-455d-9f9a-9272529da67d" />
 
-# **Diffuser**
-Players can craft Copper Ingots, Honeycomb and a Torch to make a Diffuser. Diffusers have 4 input slots. The top input can take 1 of either Honeycomb or a Birch Sap Bottle, respectively increasing the Scent Radius or Duration by 20%. 
+# **Diffuser** 
+Players can craft Copper Ingots, Honeycomb, a Glass Bottle and Flint and Steel to make a Diffuser. Diffusers have 4 input slots. The top input can take an "Enhancement."
 
-The row of three inputs can intake aromatic items, certain combinations produce a Scent. Players know they have a possible scent when a Scent Icon appears in the output slot. 
+Enhancement do one of two things, increase radius or increase duration. Honeycomb and Honeycomb Block increase radius by 20/100%. Birch Sap Bottle and Birch Sap Bucket increase duration by 20/100%. 
 
-Players can then right click with a Flint n Steel once they have a Scent to begin diffusing.
+The row of three inputs can intake various aromatic items, with certain combinations producing a Scent. Players know they have a possible scent when a Scent Icon appears in the output slot. 
 
-Unenhanced Scents last 10 mins and permeate from the Diffuser in a 10 block radius, applying a unique effect. Players can hit the Stop Scent button to cease the current Scent.
+Players can click the Power Button on the Diffuser UI to start the diffusing!
 
-**Scents**
-* Rosey (gives Regeneration) 
+Unenhanced Scents last 10 mins and permeate from the Diffuser in a 10 block radius, applying a unique effect. Players can hit the Power Button to stop the current Scent. Lastly, Diffusers that are active underwater will slowly restore Breath to players within its Scent radius.
 
-* Floral (gives Bloom)  
+## **Scents**
+Scents also have an additional recipe that is either longer in duration or a more powerful effect. These also have differing recipes.
 
-* Coniferous (gives Resistance) 
+* Rosey/Rosey II (gives Regeneration) 
 
-* Foul (gives Odorous)  
+* Floral/Floral II (gives Bloom)  
 
-Each Scent also has a rank "II" of itself that is enhanced with longer duration or more powerful effect. These have a different recipe.
+* Coniferous/Coniferous II (gives Resistance) 
 
-In addition, Diffusers that are active underwater will slowly restore Breath to players within its Scent radius.
+* Foul/Foul II (gives Odorous)  
+<img width="352" height="332" alt="image" src="https://github.com/user-attachments/assets/893897a0-60dc-47a7-8341-b40987090e4e" />
+<img width="704" height="342" alt="image" src="https://github.com/user-attachments/assets/60d0616c-0193-4b9a-b67b-e6a60d4599c7" />
 
-<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/31060094-75b1-4eca-894e-490b73f83e2c" />
-<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/16637496-b75c-42bc-bde0-313e4c460e7c" />
-<img width="160" height="320" alt="image" src="https://github.com/user-attachments/assets/0b56f0f3-fd82-48f5-95d9-f224a76baeb8" />
+_( Diffuser has been updated slightly for Into the Woods: Part 2. )_
 
 # **Brushing and Suspicious Litter**
 Brushing Suspicious Leaf Litter will grant 2 XP on completion. Rarer loot will grant additional 1-3 additional XP, the most being a total of 5 XP for finding a rare Blewit Mushroom.
@@ -94,7 +94,9 @@ A Strop cannot be used to repair another Strop.
 # **Sap Traps**
 Sap Traps are a new placeable block that will break when the first entity or player walks on it and applying the Stuck Effect to them for a short while. 
 
-In addition, Sap Traps can be used to bait certain small mobs like Rabbits and Chickens. Right clicking a Sap Trap with a Dandelion Root for example will apply the "bait" item and lure the nearby appropriate mob. Baited mobs also have Stuck applied for a lengthened duration.
+In addition, Sap Traps can be used to bait certain mobs. Right clicking a Sap Trap with a Dandelion Root for example will apply the "bait" item and lure a nearby Rabbit. Sap Traps do not generate new mobs they instead attract mobs in the area. Additionally, mobs have "favorite" foods that will attract them from an increase range. See below for what mobs can be trapped and their corresponding bait.
+
+<img width="540" height="221" alt="image" src="https://github.com/user-attachments/assets/2426e766-82e2-469f-badc-93211c79d2a2" />
 
 
 
