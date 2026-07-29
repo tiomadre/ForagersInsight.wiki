@@ -13,13 +13,13 @@ Players can find individual logs for each patch below.
 
 [**Into the Woods** (3.3) (**_Current_**)](https://modrinth.com/mod/foragers-insight/version/1.20.1-3.3(ITW))
 
-[**Into the Woods** (3.0)](https://modrinth.com/mod/foragers-insight/version/1.20.1-3.0(ITW))
+_[**_Into the Woods_** (3.0)](https://modrinth.com/mod/foragers-insight/version/1.20.1-3.0(ITW))_
 
 _[**Blossom n Bloom** (2.5)](https://modrinth.com/mod/foragers-insight/version/1.20.1-2.5(BnB))_
 
 [_**Blossom n Bloom** (2.0)_](https://modrinth.com/mod/foragers-insight/version/1.20.1-2.0(BnB))
 
-[_**Tip n Tap** (1.0)_](https://modrinth.com/mod/foragers-insight/version/1.20.1-1.0(TnT))
+_[_**Tip n Tap** (1.0)_](https://modrinth.com/mod/foragers-insight/version/1.20.1-1.0(TnT))_
 
 [_**Tip n Tap** (0.5)_](https://modrinth.com/mod/foragers-insight/version/1.20.1-0.5(TnT))
 
