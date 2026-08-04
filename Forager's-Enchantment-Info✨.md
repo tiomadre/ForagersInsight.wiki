@@ -19,7 +19,9 @@ Tappers can be enchanted with Fire Aspect. Fire Aspect enchanted Tappers will ga
 # **Unique Forager's Enchantments**
 
 ## **Farmhand** 
-A utility enchantment for Hoes, Shears and Knives. Breaking blocks with these tools will cause the drops to go directly into the player inventory. Breaking crops will replant their seed, essentially resetting the crop's stage, and will place all drops directly into the player's inventory. Direct inventory placement also works with Shears Snip interactions (right-clicks.)
+A utility enchantment for Hoes, Shears and Knives. Breaking blocks with these tools will cause the drops to go directly into the player inventory. Breaking crops will replant their seed, essentially resetting the crop's stage, and will place all drops directly into the player's inventory. 
+
+Direct inventory placement also works with Shears Snip interactions (right-clicks.)
 
 ## **Luck of the Trees** 
 A utility enchantment for Brushes. Using an enchanted Brush on Suspicious Leaf Litter will alter its loot table, causing uncommon items to be a bit more common and common items to become a bit more rarer. 
