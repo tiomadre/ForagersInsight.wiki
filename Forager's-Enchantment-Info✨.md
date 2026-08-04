@@ -12,7 +12,7 @@ Shears can be enchanted with Fortune and doing so allows drops derived from its 
 Ex.) Enchanted Mallets can be used to repair Cracked and Damaged Anvils.
 
 ## Fire Aspect
-Tappers can be enchanted with Fire Aspect. Fire Aspect enchanted Tappers will more gather Birch Syrup instead of Birch Sap, effectively skipping a step in the Syrup making process. In addition, these enchanted Tappers will harvest faster! 
+Tappers can be enchanted with Fire Aspect. Fire Aspect enchanted Tappers will gather Birch Syrup instead of Birch Sap, effectively skipping a step in the Syrup making process. In addition, these enchanted Tappers will harvest a bit faster! 
 
 (Added in Into the Woods: Part 1)
 
