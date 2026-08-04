@@ -47,4 +47,10 @@ Woodland Fern: A new fern akin to Grass or Ferns. These are replaced by other fl
 ====================
 
 Skunk Cabbage: A new flora that generates around Puddles. When walked over they apply the Odorous Effect. These can be used in the Diffuser.
+
+====================
+Wall Mushrooms and Wall Mushroom Colonies: A new variant of mushrooms and mushroom colonies. Wall Mushrooms can generate on Fallen Trees as well as rarely on Birch Trees. Wall Mushroom Colonies can generate on Fallen Trees, only!
+
+<img width="917" height="633" alt="image" src="https://github.com/user-attachments/assets/64b50d11-15a8-4482-8898-13761a1ed461" />
+
 ***
