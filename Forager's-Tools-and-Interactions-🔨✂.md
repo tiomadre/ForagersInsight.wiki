@@ -16,7 +16,7 @@ Mallets have the same tiers as Knives and can be used on the Cutting Board. In a
 
 **Crush**: Ice Blocks; Stone, Cobblestone, Gravel, Cocoa, Gourds; Sugarcane; Wheat; Sandstone; Glass
 
-**Crack**: Brick Blocks to Cracked Bricks Blocks
+**Crack**: Brick Blocks -> Cracked Brick Blocks
 
 **Condense**: Condensed Sand; Condensed Dirt (added in ITW:Part 2)
 
