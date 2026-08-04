@@ -27,7 +27,9 @@ A new effect acquired when walking over certain Birch Sap related objects, parti
 <img width="180" height="180" alt="image" src="https://github.com/user-attachments/assets/37c3bfa0-623d-4d89-b590-bda414cddd4b" />
 
 # **Sticky Resistance** 
-A new effect that grants immunity from the Stuck Effect. This effect is only derived from wearing a pair of [Waxed Boots](https://github.com/tiomadre/ForagersInsight/wiki/Forager's-Tools-and-Interactions-%F0%9F%94%A8%E2%9C%82#waxing-boots).
+A new effect that grants immunity from the Stuck Effect. This effect is only derived from wearing a pair of [Waxed Boots](https://github.com/tiomadre/ForagersInsight/wiki/Forager's-Tools-and-Interactions-%F0%9F%94%A8%E2%9C%82#waxing-boots). 
+
+Sticky Resistance II will also grant a burst of movement speed whenever moving over something that would apply Stuck.
 
 <img width="180" height="180" alt="image" src="https://github.com/user-attachments/assets/2b1415c4-9ba6-48f7-be3c-2ce9b764ce9d" />
 
