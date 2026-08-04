@@ -80,7 +80,7 @@ Some Suspicious Leaf Litter loot is dependent on the biome these blocks generate
 <img width="622" height="540" alt="image" src="https://github.com/user-attachments/assets/b614ed40-1bba-4021-b086-f363bf055ec6" />
 
 # **Waxing Boots**
-Players can craft any Boots with 1-3 Honeycomb allowing the Boots to be waxed. Waxed Boots will grant Sticky Resistance for a set amount of steps depending on how much Honeycomb was used. 
+Players can craft any Boots with 2 Honeycomb or a Honeycomb Block, allowing the Boots to be waxed. Waxed Boots will grant Sticky Resistance, or Sticky Resistance II for Honeycomb Block, for a set amount of steps depending on how much Honeycomb was used. 
 
 Walking and stepping on something that would have applied Stuck will reduce the remaining steps left.
 
