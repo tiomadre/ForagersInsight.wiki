@@ -14,11 +14,19 @@ Forager's Insight will add new biomes and features.
 
 **Suspicious Litter**: A new block similar to Suspicious Sand or Dirt that reveals biome specific loot when [Brushed](https://github.com/tiomadre/ForagersInsight/wiki/Forager's-Tools-and-Interactions-%F0%9F%94%A8%E2%9C%82#brushing-and-suspicious-litter). This grants XP when brushed.
 
-**Fallen Trees**: A new biome feature that generates in all forested biomes but has a higher chance to generate in Birch Forests and Dark Woodlands. These "trees" consist of Hollow Logs, which may generate with Mushrooms or Mushroom Colonies on them. 
+<img width="917" height="633" alt="image" src="https://github.com/user-attachments/assets/81bdb04b-e247-4c22-bc61-e9e377c12569" />
+
+**Fallen Trees**: A new biome feature that generates in all forested biomes but has a higher chance to generate in Birch Forests and Dark Woodlands. These "trees" consist of Hollow Logs, which may generate with Mushrooms or Mushroom Colonies on them. Hollow Logs act similarly to Rich Soil, except it grows Mushrooms into Colonies noticeably slower. Grass, Woodland Ferns and rare Ghost Pipes may also generate around these features.
+
+<img width="917" height="633" alt="image" src="https://github.com/user-attachments/assets/50f50563-5c32-4f7d-99fe-f5dae146e004" />
 
 **Puddles**: A new biome feature that generates in all forested biomes. These are small puddles that consist of waterlogged Shallow Dirt and a ring of Grass Blocks that may have Grass or Skunk Cabbage on it.
 
+<img width="917" height="633" alt="image" src="https://github.com/user-attachments/assets/dea334f2-a8ee-47e0-a46f-fd9119359c4f" />
+
 **Sap Splotch**: A new feature that generates in Birch Forests around Sappy Birch Trees. Sap Splotches instantly break and apply Stuck for a short duration when walked over. These can be avoided, broken or used to fill a Glass Bottle and get a Birch Sap Bottle.
+
+<img width="917" height="633" alt="image" src="https://github.com/user-attachments/assets/a1f6c433-7297-42a8-822a-6158ffb1d842" />
 
 ***
 
