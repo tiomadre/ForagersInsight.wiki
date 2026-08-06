@@ -50,7 +50,7 @@ Skunk Cabbage: A new flora that generates around Puddles. When walked over they 
 
 ====================
 
-Wall Mushrooms and Wall Mushroom Colonies: A new variant of mushrooms and mushroom colonies. Wall Mushrooms can generate on Fallen Trees as well as rarely on Birch Trees. Wall Mushroom Colonies can generate on Fallen Trees, only! Players can also place Mushrooms/Colonies on the sides of blocks if the placement conditions are right!
+Wall Mushrooms and Wall Mushroom Colonies: A new variant of mushrooms and mushroom colonies. Wall Mushrooms can generate on Fallen Trees as well as rarely on Birch Trees. Wall Mushroom Colonies can generate on Fallen Trees, only! Players can also place Mushrooms/Colonies on the sides of blocks if the placement conditions are right! 
 
 <img width="917" height="633" alt="image" src="https://github.com/user-attachments/assets/64b50d11-15a8-4482-8898-13761a1ed461" />
 
