@@ -9,9 +9,9 @@ The changelog history in entirety is located here: https://modrinth.com/mod/fora
 
 Players can find individual logs for each patch below.
 
-[**Into the Woods: Part 2** (3.5) (**Upcoming Patch**)](https://github.com/tiomadre/ForagersInsight/wiki/Forager%27s-Changelogs-%F0%9F%93%9C/)
+[**Into the Woods: Part 2** (3.5) (**_Current_**)](https://modrinth.com/mod/foragers-insight/version/1.20.1-3.5(ITW2))
 
-[**Into the Woods** (3.3) (**_Current_**)](https://modrinth.com/mod/foragers-insight/version/1.20.1-3.3(ITW))
+[**Into the Woods** (3.3)](https://modrinth.com/mod/foragers-insight/version/1.20.1-3.3(ITW))
 
 _[**_Into the Woods_** (3.0)](https://modrinth.com/mod/foragers-insight/version/1.20.1-3.0(ITW))_
 
