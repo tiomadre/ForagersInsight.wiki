@@ -24,7 +24,7 @@ Forager's Insight will add new biomes and features.
 
 ====================
 
-**Puddles**: A new biome feature that generates in all forested biomes. These are small puddles that consist of waterlogged Shallow Dirt and a ring of Grass Blocks that may have Grass or Skunk Cabbage on it.
+**Puddles**: A new biome feature that generates in all forested biomes. These are small puddles that consist of waterlogged Shallow Dirt and a ring of Grass Blocks that may have Woodland Ferns or Skunk Cabbage on it.
 
 <img width="917" height="633" alt="image" src="https://github.com/user-attachments/assets/dea334f2-a8ee-47e0-a46f-fd9119359c4f" />
 
