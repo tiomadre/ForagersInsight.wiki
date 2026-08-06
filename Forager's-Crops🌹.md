@@ -1,6 +1,6 @@
 ![image](https://github.com/user-attachments/assets/09b5a488-f508-4bb5-b6b5-9928b819236e)
 
-Forager's Insight has two main categories of crops. Flowers and Trees. 
+Forager's Insight add a several new crops! These range from flowers to fungi to trees!
 
 # **Vanilla Flower Crops**
 Rose Bushes, Poppy and Dandelion will function similarly to the crops of Farmer's Delight in how they are obtained, in that they can be broken with a Knife to drop their respective seed and cultivate them. 
