@@ -5,4 +5,6 @@ Forager's Insight has compatibility with other mods! This is currently limited t
 ***
 
 # **Current Compat**
-## **JEI**
+## **JEI** 
+
+Players can view standard recipes as well as unique ones like Boot Waxing and Diffusing Recipes.
